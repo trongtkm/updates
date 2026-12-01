@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.17",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.17/XToolKCCSetup-3.4.0.17.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.17",
-    "notes":  "Ban 3.4.0.17: gom cac ban 3.3.46.260 - 3.4.0.17. Flatten to DXF: sua loi khong xuat duoc khi sheet co hai view trung ten (loi same key); khi SolidWorks 2024 tra thieu canh cat cua view thi lay du canh tu than part, khong con tu choi DXF dung. Kem cac sua DXF truoc do (khe MARK, lo MARK, dong khe ho nho, tra component ve lightweight), Ghi vao model nhanh hon, ho tro SOLIDWORKS 2024 SP5, Make 2D / Flatten + 2D co break view va ky hieu mat cat.",
-    "published":  "2026-11-26T07:25:56Z",
+    "version":  "3.4.0.18",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.18/XToolKCCSetup-3.4.0.18.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.18",
+    "notes":  "Ban 3.4.0.18: View2DXF / Flatten to DXF / Save format nhan dang view Flatten theo cau hinh dang hien thi cua view. View thuong (view chieu, model view) hien cau hinh trai phang (ten co SM-FLAT-PATTERN hoac dang bat Flat-Pattern), than phang that va huong nhin vuong goc mat tam duoc xuat nhu view Flatten (kiem Flat-Pattern, don layer phu, lay duong uon tu feature Flat-Pattern). View cung cau hinh nhung nhin vao canh tam van la view thuong. Bo cac diem POINT cua kich thuoc con sot trong DXF.",
+    "published":  "2026-12-01T05:26:29Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "BFD8D532332CA3DC7883B4816992FECABC9BDDE66289458E501841108A92F531",
+                     "value":  "17BEAAFDD07B29DB71768004E808E7728CCF0F4FA7B2D0778C3F77053440237D",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
