@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.114.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.114.0/KCCManagerSetup-3.3.114.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.114.0",
-    "notes":  "Nut noi \u0027Xac nhan ve som\u0027 buoi chieu cho nguoi da xac nhan gio vao som (ve som tu 17:00 tru so phut den som). Can server 3.3.114.0.",
-    "published":  "2026-11-27T10:02:34Z",
+    "version":  "3.3.116.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.116.0/KCCManagerSetup-3.3.116.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.116.0",
+    "notes":  "T\u0103ng ca \u0111\u0103ng k\u00fd v\u00e0 x\u00e1c nh\u1eadn theo block 1 gi\u1edd (1h, 2h...), kh\u00f4ng c\u00f2n 30 ph\u00fat; l\u1ebb tr\u00ean 50 ph\u00fat t\u00ednh 1 gi\u1edd. N\u00fat v\u1ec1 sau bu\u1ed5i chi\u1ec1u cho \u0111\u01a1n t\u0103ng ca b\u1eaft \u0111\u1ea7u tr\u01b0\u1edbc 08:00.",
+    "published":  "2026-12-02T23:33:24Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "F2F3D31AFC06CC42AF396D564F86BEBCE47961198B69C283CC144BE7E0312374",
+                     "value":  "1DB562A6BF0561BF6D38B0F0F789B07DDD173B318FBE46C93A0C747F089E30B4",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
