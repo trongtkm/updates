@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.116.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.116.0/KCCManagerSetup-3.3.116.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.116.0",
-    "notes":  "T\u0103ng ca \u0111\u0103ng k\u00fd v\u00e0 x\u00e1c nh\u1eadn theo block 1 gi\u1edd (1h, 2h...), kh\u00f4ng c\u00f2n 30 ph\u00fat; l\u1ebb tr\u00ean 50 ph\u00fat t\u00ednh 1 gi\u1edd. N\u00fat v\u1ec1 sau bu\u1ed5i chi\u1ec1u cho \u0111\u01a1n t\u0103ng ca b\u1eaft \u0111\u1ea7u tr\u01b0\u1edbc 08:00.",
-    "published":  "2026-12-02T23:33:24Z",
+    "version":  "3.3.117.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.117.0/KCCManagerSetup-3.3.117.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.117.0",
+    "notes":  "3.3.117.0: \u6b8b\u696d\u5c4a ch\u1ecdn task (\u8a2d\u8a08/\u30d0\u30e9\u56f3); \u500b\u4eba\u65e5\u5831 t\u1ef1 \u0111i\u1ec1n \u6642\u9593\u5916 + task theo \u0111\u01a1n t\u0103ng ca; s\u1eeda l\u1ed7i l\u01b0u \u5b9a\u6642 b\u1ecb 0",
+    "published":  "2026-12-03T02:18:56Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "1DB562A6BF0561BF6D38B0F0F789B07DDD173B318FBE46C93A0C747F089E30B4",
+                     "value":  "7950DFD838DE47C55543432BCD6D6A9F02670AA1AF828196AABF932CA92A3D5F",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
