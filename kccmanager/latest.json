@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.126.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.126.0/KCCManagerSetup-3.3.126.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.126.0",
-    "notes":  "Tab \u65e9\u51fa (xac nhan di lam som, tang ca) hien thi theo ky 21\u219220.",
-    "published":  "2026-12-04T22:16:17Z",
+    "version":  "3.3.128.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.128.0/KCCManagerSetup-3.3.128.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.128.0",
+    "notes":  "Server Manager: hien moi may da ket noi, chan tai khoan/may/IP; client bao khi bi chan",
+    "published":  "2026-12-04T22:45:21Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "CB9199325DAE93F477882FF9C6C9A4DB3693D9ACF8F0A07A416E2947377EC989",
+                     "value":  "28E50A696DB49E300AD6BF9D5DF19D05240CE8DFDA9BE471767DB4E5C10D27AC",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
