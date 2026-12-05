@@ -1,17 +1,17 @@
 {
     "app": "kccmanager",
-    "version": "3.3.132.0",
-    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.132.0/KCCManagerSetup-3.3.132.0.exe",
-    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.132.0",
-    "notes": "Man hinh dang mo tu tai lai khi du lieu tren server doi (can server 3.3.132.0); 日報 tu them 時間外 khi tang ca da xac nhan; bo tu ghi task vao 日報 khi giao task",
-    "published": "2026-12-05T08:14:30Z",
+    "version": "3.3.133.0",
+    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.133.0/KCCManagerSetup-3.3.133.0.exe",
+    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.133.0",
+    "notes": "Gio tang ca xac nhan tru nghi trua 12:00-13:00 va lam tron block 1 gio (du tren 50 phut moi tinh 1 gio)",
+    "published": "",
     "mandatory": {
         "value": false,
         "minVersion": null,
         "mode": 0
     },
     "checksum": {
-        "value": "C574584E2C9A388B7C0EC7E33834B1EE63F9083199891EDF6AC9CFE5868BBC2F",
+        "value": "7FDD9AC4CC37458963432AE9572B14D69EABAFFF06825EECF2ECD8CBA3DF22A1",
         "hashingAlgorithm": "SHA256"
     }
 }
