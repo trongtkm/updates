@@ -4,7 +4,7 @@
     "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.133.0/KCCManagerSetup-3.3.133.0.exe",
     "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.133.0",
     "notes": "Gio tang ca xac nhan tru nghi trua 12:00-13:00 va lam tron block 1 gio (du tren 50 phut moi tinh 1 gio)",
-    "published": "",
+    "published": "2026-12-05T13:09:48Z",
     "mandatory": {
         "value": false,
         "minVersion": null,
