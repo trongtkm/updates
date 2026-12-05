@@ -1,17 +1,17 @@
 {
-    "app":  "kccmanager",
-    "version":  "3.3.129.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.129.0/KCCManagerSetup-3.3.129.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.129.0",
-    "notes":  "Nut xac nhan gio tang ca/ve som on dinh hon: don di lam som chi tinh den 08:00, nut noi nap lai truoc khi bam, chong bam trung, hop thoai luon hien tren; don tang ca chua duyet sua duoc sau khi tu bam gio vao",
-    "published":  "2026-12-05T01:58:57Z",
-    "mandatory":  {
-                      "value":  false,
-                      "minVersion":  null,
-                      "mode":  0
-                  },
-    "checksum":  {
-                     "value":  "DBF7EB5B7C36DFB113B266F4D121535A1410349F1B864A338665A0C28EE1F74E",
-                     "hashingAlgorithm":  "SHA256"
-                 }
+    "app": "kccmanager",
+    "version": "3.3.132.0",
+    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.132.0/KCCManagerSetup-3.3.132.0.exe",
+    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.132.0",
+    "notes": "Man hinh dang mo tu tai lai khi du lieu tren server doi (can server 3.3.132.0); 日報 tu them 時間外 khi tang ca da xac nhan; bo tu ghi task vao 日報 khi giao task",
+    "published": "2026-12-05T08:14:30Z",
+    "mandatory": {
+        "value": false,
+        "minVersion": null,
+        "mode": 0
+    },
+    "checksum": {
+        "value": "C574584E2C9A388B7C0EC7E33834B1EE63F9083199891EDF6AC9CFE5868BBC2F",
+        "hashingAlgorithm": "SHA256"
+    }
 }
