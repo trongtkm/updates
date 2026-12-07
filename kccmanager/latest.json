@@ -1,17 +1,17 @@
 {
-    "app": "kccmanager",
-    "version": "3.3.133.0",
-    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.133.0/KCCManagerSetup-3.3.133.0.exe",
-    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.133.0",
-    "notes": "Gio tang ca xac nhan tru nghi trua 12:00-13:00 va lam tron block 1 gio (du tren 50 phut moi tinh 1 gio)",
-    "published": "2026-12-05T13:09:48Z",
-    "mandatory": {
-        "value": false,
-        "minVersion": null,
-        "mode": 0
-    },
-    "checksum": {
-        "value": "7FDD9AC4CC37458963432AE9572B14D69EABAFFF06825EECF2ECD8CBA3DF22A1",
-        "hashingAlgorithm": "SHA256"
-    }
+    "app":  "kccmanager",
+    "version":  "3.3.134.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.134.0/KCCManagerSetup-3.3.134.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.134.0",
+    "notes":  "B\u1ea3ng tin \u901a\u77e5: m\u1ee5c Y\u00eau c\u1ea7u ho\u00e0n th\u00e0nh (\u5b8c\u4e86\u8981\u6c42) + n\u00fat \u5b8c\u4e86, ch\u1ec9 t\u00e0i kho\u1ea3n mtrong",
+    "published":  "2026-12-07T09:27:49Z",
+    "mandatory":  {
+                      "value":  false,
+                      "minVersion":  null,
+                      "mode":  0
+                  },
+    "checksum":  {
+                     "value":  "A85F8F5299218BBD38D9C07C4FA99F63F64B472013907109A7BBE4C966CF17E9",
+                     "hashingAlgorithm":  "SHA256"
+                 }
 }
