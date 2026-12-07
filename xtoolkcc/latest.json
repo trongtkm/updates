@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.18",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.18/XToolKCCSetup-3.4.0.18.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.18",
-    "notes":  "Ban 3.4.0.18: View2DXF / Flatten to DXF / Save format nhan dang view Flatten theo cau hinh dang hien thi cua view. View thuong (view chieu, model view) hien cau hinh trai phang (ten co SM-FLAT-PATTERN hoac dang bat Flat-Pattern), than phang that va huong nhin vuong goc mat tam duoc xuat nhu view Flatten (kiem Flat-Pattern, don layer phu, lay duong uon tu feature Flat-Pattern). View cung cau hinh nhung nhin vao canh tam van la view thuong. Bo cac diem POINT cua kich thuoc con sot trong DXF.",
-    "published":  "2026-12-01T05:26:29Z",
+    "version":  "3.4.0.19",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.19/XToolKCCSetup-3.4.0.19.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.19",
+    "notes":  "3.4.0.19: Order number list (tehai bango) and the other KCCManager API calls now go to the new server KCCServer (http://kccserver:5151); the old DOKUWIKI address saved on a machine is replaced automatically. Updates come only from the release repository; the internal update server and the update source box in Settings are removed.",
+    "published":  "2026-12-07T09:37:07Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "17BEAAFDD07B29DB71768004E808E7728CCF0F4FA7B2D0778C3F77053440237D",
+                     "value":  "78570B4D5169632B9ED88B56D8766DF0BF1DACA4435DDA478096B69C2DCBD8B8",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
