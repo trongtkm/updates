@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.19",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.19/XToolKCCSetup-3.4.0.19.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.19",
-    "notes":  "3.4.0.19: Order number list (tehai bango) and the other KCCManager API calls now go to the new server KCCServer (http://kccserver:5151); the old DOKUWIKI address saved on a machine is replaced automatically. Updates come only from the release repository; the internal update server and the update source box in Settings are removed.",
-    "published":  "2026-12-07T09:37:07Z",
+    "version":  "3.4.0.20",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.20/XToolKCCSetup-3.4.0.20.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.20",
+    "notes":  "3.4.0.20: EASM / CSV export ticks only EASM and CSV by default and no longer hangs (faster table read, no message boxes mid-export, stalled eDrawings worker is ended). New parts list template (buzai list .xlsm). Write to model (Link2Part): stall watchdog in the day log; error logs are sent to KCC Server Manager on KCCServer.",
+    "published":  "2026-12-08T08:13:39Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "78570B4D5169632B9ED88B56D8766DF0BF1DACA4435DDA478096B69C2DCBD8B8",
+                     "value":  "885F44F317ED9E0970FBF1824E10EACDCD9E96119B8DA0F8557748B1346B654B",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
