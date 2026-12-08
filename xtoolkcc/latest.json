@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.20",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.20/XToolKCCSetup-3.4.0.20.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.20",
-    "notes":  "3.4.0.20: EASM / CSV export ticks only EASM and CSV by default and no longer hangs (faster table read, no message boxes mid-export, stalled eDrawings worker is ended). New parts list template (buzai list .xlsm). Write to model (Link2Part): stall watchdog in the day log; error logs are sent to KCC Server Manager on KCCServer.",
-    "published":  "2026-12-08T08:13:39Z",
+    "version":  "3.4.0.21",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.21/XToolKCCSetup-3.4.0.21.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.21",
+    "notes":  "3.4.0.21: Error logs of Write to model (Link2Part) are sent through the KCCManager API server on KCCServer (port 5151) instead of port 5050. 3.4.0.20: EASM / CSV export ticks only EASM and CSV by default and no longer hangs; new parts list template (buzai list .xlsm); Link2Part stall watchdog in the day log.",
+    "published":  "2026-12-08T08:29:03Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "885F44F317ED9E0970FBF1824E10EACDCD9E96119B8DA0F8557748B1346B654B",
+                     "value":  "069D2D4CDE2F6B7491EB954B544AA54703A9D9A59FEBCA40595FC8C42A145000",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
