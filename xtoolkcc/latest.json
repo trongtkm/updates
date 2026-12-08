@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.22",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.22/XToolKCCSetup-3.4.0.22.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.22",
-    "notes":  "3.4.0.22: Web HTML export: fixed \u0027eDrawings control could not be started: HRESULT 0x80040200\u0027 on machines with a different eDrawings version; worker error texts no longer shown as question marks. 3.4.0.21: Link2Part error logs go through the KCCManager API server (port 5151). 3.4.0.20: EASM / CSV export ticks only EASM and CSV by default and no longer hangs; new parts list template (buzai list .xlsm).",
-    "published":  "2026-12-08T09:07:18Z",
+    "version":  "3.4.0.23",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.23/XToolKCCSetup-3.4.0.23.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.23",
+    "notes":  "3.4.0.23: The update window opens by itself at startup when a newer version exists; after closing it stays quiet for that version for 7 days. Web HTML export: fixed \u0027eDrawings control could not be started: HRESULT 0x80040200\u0027. Link2Part error logs go through the KCCManager API server (port 5151). EASM / CSV export ticks only EASM and CSV by default and no longer hangs; new parts list template (buzai list .xlsm).",
+    "published":  "2026-12-08T09:11:39Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "848EC5A550CE47F47C9A7F2B2F9ED7ADD0F2C4C8F624A7C5D75711B8C372AE9C",
+                     "value":  "83AF0AEFC4AF76185D29EEF9BFBFB6C0BE0446C596199106882E50A8F5C5859F",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
