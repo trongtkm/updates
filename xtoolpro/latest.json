@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.22",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.22/XToolProSetup-3.4.0.22.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.22",
-    "notes":  "3.4.0.22: Web HTML export: fixed \u0027eDrawings control could not be started: HRESULT 0x80040200\u0027 on machines with a different eDrawings version; worker error texts no longer shown as question marks. 3.4.0.21: Link2Part error logs go through the KCCManager API server (port 5151). 3.4.0.20: EASM / CSV export ticks only EASM and CSV by default and no longer hangs; new parts list template (buzai list .xlsm).",
-    "published":  "2026-12-08T09:05:09Z",
+    "version":  "3.4.0.23",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.23/XToolProSetup-3.4.0.23.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.23",
+    "notes":  "3.4.0.23: The update window opens by itself at startup when a newer version exists; after closing it stays quiet for that version for 7 days. Web HTML export: fixed \u0027eDrawings control could not be started: HRESULT 0x80040200\u0027. Link2Part error logs go through the KCCManager API server (port 5151). EASM / CSV export ticks only EASM and CSV by default and no longer hangs; new parts list template (buzai list .xlsm).",
+    "published":  "2026-12-08T09:09:37Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "D85613B38310F28EEDE80E33AF2C14229CEA93397D7A51C1F785F284B236F1EB",
+                     "value":  "1A98572C477A876911095DD3E9AC79AF621AA08244E18ACA39DDD6F98ACCF6C7",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
