@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.19",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.19/XToolProSetup-3.4.0.19.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.19",
-    "notes":  "3.4.0.19: Order number list (tehai bango) and the other KCCManager API calls now go to the new server KCCServer (http://kccserver:5151); the old DOKUWIKI address saved on a machine is replaced automatically. Updates come only from the release repository; the internal update server and the update source box in Settings are removed.",
-    "published":  "2026-12-07T09:34:45Z",
+    "version":  "3.4.0.20",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.20/XToolProSetup-3.4.0.20.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.20",
+    "notes":  "3.4.0.20: EASM / CSV export ticks only EASM and CSV by default and no longer hangs (faster table read, no message boxes mid-export, stalled eDrawings worker is ended). New parts list template (buzai list .xlsm). Write to model (Link2Part): stall watchdog in the day log; error logs are sent to KCC Server Manager on KCCServer.",
+    "published":  "2026-12-08T08:11:32Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "726BD656A355138261093EAC3ACFC02660C0E3C15C8F30E3EB41AD3C12AE39A3",
+                     "value":  "2B645A6EF2BE051996B9E265A5878C64B72707B7C77FD0B29EDDE5E0D33C9C6F",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
