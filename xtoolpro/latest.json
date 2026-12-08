@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.20",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.20/XToolProSetup-3.4.0.20.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.20",
-    "notes":  "3.4.0.20: EASM / CSV export ticks only EASM and CSV by default and no longer hangs (faster table read, no message boxes mid-export, stalled eDrawings worker is ended). New parts list template (buzai list .xlsm). Write to model (Link2Part): stall watchdog in the day log; error logs are sent to KCC Server Manager on KCCServer.",
-    "published":  "2026-12-08T08:11:32Z",
+    "version":  "3.4.0.21",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.21/XToolProSetup-3.4.0.21.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.21",
+    "notes":  "3.4.0.21: Error logs of Write to model (Link2Part) are sent through the KCCManager API server on KCCServer (port 5151) instead of port 5050. 3.4.0.20: EASM / CSV export ticks only EASM and CSV by default and no longer hangs; new parts list template (buzai list .xlsm); Link2Part stall watchdog in the day log.",
+    "published":  "2026-12-08T08:27:01Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "2B645A6EF2BE051996B9E265A5878C64B72707B7C77FD0B29EDDE5E0D33C9C6F",
+                     "value":  "46D6E9EAA39CC83102F84D61E8CABBC3FBA4DF61B058A8E0248077D529E4005B",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
