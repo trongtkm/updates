@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.23",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.23/XToolKCCSetup-3.4.0.23.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.23",
-    "notes":  "3.4.0.23: The update window opens by itself at startup when a newer version exists; after closing it stays quiet for that version for 7 days. Web HTML export: fixed \u0027eDrawings control could not be started: HRESULT 0x80040200\u0027. Link2Part error logs go through the KCCManager API server (port 5151). EASM / CSV export ticks only EASM and CSV by default and no longer hangs; new parts list template (buzai list .xlsm).",
-    "published":  "2026-12-08T09:11:39Z",
+    "version":  "3.4.0.24",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.24/XToolKCCSetup-3.4.0.24.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.24",
+    "notes":  "3.4.0.24: Flatten + 2D: curved plates whose surface has a very short edge at a corner (for example 0.05 mm) no longer stop with \u0027InsertFlattenSurface2 failed\u0027; SOLIDWORKS Flatten Surface is retried from the other corner points of the face.",
+    "published":  "2026-12-09T04:24:56Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "83AF0AEFC4AF76185D29EEF9BFBFB6C0BE0446C596199106882E50A8F5C5859F",
+                     "value":  "5EE3F295584B852CEC6209BFE8A1D06DA63C9763580D93D059E0C91D312DED79",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
