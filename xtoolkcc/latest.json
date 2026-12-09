@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.25",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.25/XToolKCCSetup-3.4.0.25.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.25",
-    "notes":  "3.4.0.25: Error report after SOLIDWORKS ended abnormally now says whether SOLIDWORKS hung or stopped suddenly, and attaches the Windows event entries for SLDWORKS and the SOLIDWORKS journal. Web HTML export: corrected the fallback events interface id of the eDrawings control. 3.4.0.24: Flatten + 2D on curved plates with a very short edge at a corner no longer stops with \u0027InsertFlattenSurface2 failed\u0027.",
-    "published":  "2026-12-09T04:32:46Z",
+    "version":  "3.4.0.26",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.26/XToolKCCSetup-3.4.0.26.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.26",
+    "notes":  "3.4.0.26: Flatten + 2D: before flattening, the part is switched to the Default configuration and all its other configurations are deleted (including an old ...SM-FLAT-PATTERN one), so the drawing is made from a clean part; when run from an assembly only old ...SM-FLAT-PATTERN configurations are deleted. The \u0027delete configurations\u0027 checkbox now applies to Make 2D only.",
+    "published":  "2026-12-09T06:53:25Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "883C82417BFB64DB87D589238838CD5E80F8891CAB3FF9AF5085B3EFA5557493",
+                     "value":  "113837BD7A521F9E75C0BC75CF3FC245ACF15F7B2023A7E8330AF88C35651603",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
