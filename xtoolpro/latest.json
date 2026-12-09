@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.24",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.24/XToolProSetup-3.4.0.24.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.24",
-    "notes":  "3.4.0.24: Flatten + 2D: curved plates whose surface has a very short edge at a corner (for example 0.05 mm) no longer stop with \u0027InsertFlattenSurface2 failed\u0027; SOLIDWORKS Flatten Surface is retried from the other corner points of the face.",
-    "published":  "2026-12-09T04:22:51Z",
+    "version":  "3.4.0.25",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.25/XToolProSetup-3.4.0.25.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.25",
+    "notes":  "3.4.0.25: Error report after SOLIDWORKS ended abnormally now says whether SOLIDWORKS hung or stopped suddenly, and attaches the Windows event entries for SLDWORKS and the SOLIDWORKS journal. Web HTML export: corrected the fallback events interface id of the eDrawings control. 3.4.0.24: Flatten + 2D on curved plates with a very short edge at a corner no longer stops with \u0027InsertFlattenSurface2 failed\u0027.",
+    "published":  "2026-12-09T04:30:43Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "AA365768004069151DDBE12A2600FA5E8E2A354CD177C6F81ECF4CF39579258D",
+                     "value":  "D3D6C16DF3532C21CCAC0A50671E991A71D80A1A962509E624F2166AE86582C5",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
