@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.26",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.26/XToolKCCSetup-3.4.0.26.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.26",
-    "notes":  "3.4.0.26: Flatten + 2D: before flattening, the part is switched to the Default configuration and all its other configurations are deleted (including an old ...SM-FLAT-PATTERN one), so the drawing is made from a clean part; when run from an assembly only old ...SM-FLAT-PATTERN configurations are deleted. The \u0027delete configurations\u0027 checkbox now applies to Make 2D only.",
-    "published":  "2026-12-09T06:53:25Z",
+    "version":  "3.4.0.27",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.27/XToolKCCSetup-3.4.0.27.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.27",
+    "notes":  "Link2Part: a purchased part with no W/L in both the part and its drawing (for example a hinge) is no longer reported as an error after \u0027Ghi vao model\u0027, so errorLog and the error report no longer open for it; a part that still holds an old W/L which could not be refreshed is reported as before. Read Part no longer opens such a drawing in SOLIDWORKS just to re-read the blank W/L.",
+    "published":  "2026-12-09T08:56:59Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "113837BD7A521F9E75C0BC75CF3FC245ACF15F7B2023A7E8330AF88C35651603",
+                     "value":  "071B416494F3DBD137E4607DBCC83ABE22CF666887EFEDD4E8A7F4670E79E602",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
