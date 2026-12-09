@@ -1,17 +1,17 @@
 {
     "app":  "pdmcad",
-    "version":  "3.6.7",
-    "url":  "https://github.com/trongtkm/updates/releases/download/pdmcad-v3.6.7/PDMCADSetup-3.6.7.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/pdmcad-v3.6.7",
-    "notes":  "Sao l\u01b0u t\u1ef1 \u0111\u1ed9ng CAD \u00e1p h\u1ea1n m\u1ee9c dung l\u01b0\u1ee3ng (MaxTotalSizeMB, m\u1eb7c \u0111\u1ecbnh 4 GB): t\u1ef1 xo\u00e1 b\u1ea3n sao l\u01b0u c\u0169 nh\u1ea5t khi v\u01b0\u1ee3t h\u1ea1n m\u1ee9c.",
-    "published":  "2026-11-21T13:31:19Z",
+    "version":  "3.6.8",
+    "url":  "https://github.com/trongtkm/updates/releases/download/pdmcad-v3.6.8/PDMCADSetup-3.6.8.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/pdmcad-v3.6.8",
+    "notes":  "M\u00e1y ch\u1ee7 PDM m\u1edbi tr\u00ean KCCSERVER (kccserver:5000), \u0111\u1ecba ch\u1ec9 c\u1ed1 \u0111\u1ecbnh; PDM Cloud trong Explorer; \u0111\u1ed3ng b\u1ed9 n\u1ed1i ti\u1ebfp \u0111\u01b0\u1ee3c; KCC t\u0103ng d\u1ea7n.",
+    "published":  "2026-12-09T04:17:08Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "BF5D9468EFE087C9698334A6B0B5C2E8EA881B799DD5425B0333E2752EC367DC",
+                     "value":  "FC035B5F3750C0ADD2FFC6ACC839600DBB9C399ADF2A280948DF83E718F1682F",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
