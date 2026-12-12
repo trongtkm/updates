@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.30",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.30/XToolKCCSetup-3.4.0.30.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.30",
-    "notes":  "3.4.0.30: EASM / CSV export: hidden components are suppressed and restored in one SOLIDWORKS call instead of one by one; on an assembly with 122 hidden components the export took about 16 minutes with SOLIDWORKS not responding, the same step now takes about 15 seconds.",
-    "published":  "2026-12-12T11:35:01Z",
+    "version":  "3.4.0.31",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.31/XToolKCCSetup-3.4.0.31.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.31",
+    "notes":  "3.4.0.31: Drawing to PDF (tab Sync, PDF24 and other printers): a ticked unit or part that has no drawing file (.SLDDRW) is skipped instead of cancelling the whole export; the other drawings are still exported and merged into one PDF, and the error log lists the skipped names.",
+    "published":  "2026-12-12T12:32:23Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "946B9974AA01791CBC19CA106B4A74A1D1FE004AF3BDBA51B14FC4C4DCCDADF0",
+                     "value":  "3636830ADF6F0E740BCB03AA67D0AEE4F19015A80FBC18CCA2F9A30B620061AA",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
