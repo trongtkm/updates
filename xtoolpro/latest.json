@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.30",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.30/XToolProSetup-3.4.0.30.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.30",
-    "notes":  "3.4.0.30: EASM / CSV export: hidden components are suppressed and restored in one SOLIDWORKS call instead of one by one; on an assembly with 122 hidden components the export took about 16 minutes with SOLIDWORKS not responding, the same step now takes about 15 seconds.",
-    "published":  "2026-12-12T11:32:48Z",
+    "version":  "3.4.0.31",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.31/XToolProSetup-3.4.0.31.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.31",
+    "notes":  "3.4.0.31: Drawing to PDF (tab Sync, PDF24 and other printers): a ticked unit or part that has no drawing file (.SLDDRW) is skipped instead of cancelling the whole export; the other drawings are still exported and merged into one PDF, and the error log lists the skipped names.",
+    "published":  "2026-12-12T12:30:07Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "78EA28D8DE5F47D6F19DBBE6A03682AC97C193EE56373434137F74472EE2A8C9",
+                     "value":  "D79A2CF15C50C3FD9BF62DEF9919E6F455E0C88A2E3977FA4B6F02C5CC37FE51",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
