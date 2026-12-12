@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.27",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.27/XToolKCCSetup-3.4.0.27.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.27",
-    "notes":  "Link2Part: a purchased part with no W/L in both the part and its drawing (for example a hinge) is no longer reported as an error after \u0027Ghi vao model\u0027, so errorLog and the error report no longer open for it; a part that still holds an old W/L which could not be refreshed is reported as before. Read Part no longer opens such a drawing in SOLIDWORKS just to re-read the blank W/L.",
-    "published":  "2026-12-09T08:56:59Z",
+    "version":  "3.4.0.29",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.29/XToolKCCSetup-3.4.0.29.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.29",
+    "notes":  "(1) New \u0027Balloon\u0027 tab for drawings (ported from SwModuleTool AutoBalloon): writes balloons for level-1 sub-assemblies (parts directly under the top assembly are skipped) or for each part (part number), places them around the views without covering lines, dimensions or other balloons, keeps manual balloons, and has \u0027Undo last write\u0027, which removes the last run\u0027s balloons and restores any view scale it changed; automatic view scale reduction is off by default; works on SOLIDWORKS 2024 and 2026. (2) Includes the 3.4.0.28 fixes: Flatten to DXF turns the SOLIDWORKS option \u0027Scale output 1:1\u0027 off during the export and restores it (parts on sheets not at 1:1 no longer fail); errors not caused by the add-in are only logged locally; new \u0027Bao loi\u0027 button on the task pane status bar; error reports go to XToolPro.Server (port 5252). (3) Workstation log folder: the folder where the add-in writes its logs can be set on XToolPro.Server and is applied from the next start (default %APPDATA%\\XToolPro\\logs; local paths only).",
+    "published":  "2026-12-12T05:02:03Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "071B416494F3DBD137E4607DBCC83ABE22CF666887EFEDD4E8A7F4670E79E602",
+                     "value":  "4F30EE3FFAA40CBACD1E50CF75F9BD8859C46913E6D6E198DC562A7ED75ABEDC",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
