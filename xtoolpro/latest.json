@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.29",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.29/XToolProSetup-3.4.0.29.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.29",
-    "notes":  "(1) New \u0027Balloon\u0027 tab for drawings (ported from SwModuleTool AutoBalloon): writes balloons for level-1 sub-assemblies (parts directly under the top assembly are skipped) or for each part (part number), places them around the views without covering lines, dimensions or other balloons, keeps manual balloons, and has \u0027Undo last write\u0027, which removes the last run\u0027s balloons and restores any view scale it changed; automatic view scale reduction is off by default; works on SOLIDWORKS 2024 and 2026. (2) Includes the 3.4.0.28 fixes: Flatten to DXF turns the SOLIDWORKS option \u0027Scale output 1:1\u0027 off during the export and restores it (parts on sheets not at 1:1 no longer fail); errors not caused by the add-in are only logged locally; new \u0027Bao loi\u0027 button on the task pane status bar; error reports go to XToolPro.Server (port 5252). (3) Workstation log folder: the folder where the add-in writes its logs can be set on XToolPro.Server and is applied from the next start (default %APPDATA%\\XToolPro\\logs; local paths only).",
-    "published":  "2026-12-12T04:59:56Z",
+    "version":  "3.4.0.30",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.30/XToolProSetup-3.4.0.30.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.30",
+    "notes":  "3.4.0.30: EASM / CSV export: hidden components are suppressed and restored in one SOLIDWORKS call instead of one by one; on an assembly with 122 hidden components the export took about 16 minutes with SOLIDWORKS not responding, the same step now takes about 15 seconds.",
+    "published":  "2026-12-12T11:32:48Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "911412ADC1056AE5BB5AB2EC4E116ACCB9221650AB232FB6E7FCA7AD61473BC7",
+                     "value":  "78EA28D8DE5F47D6F19DBBE6A03682AC97C193EE56373434137F74472EE2A8C9",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
