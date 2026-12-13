@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.32",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.32/XToolKCCSetup-3.4.0.32.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.32",
-    "notes":  "3.4.0.32: EASM / CSV export: hidden components are suppressed and restored in one SOLIDWORKS call (3.4.0.30 tried this but SOLIDWORKS refused the call); on job 2431 with 122 hidden components the export went from about 16.5 minutes to about 22 seconds. Drawing to PDF (Sync tab): models without a 2D drawing are skipped and the rest is exported and merged (3.4.0.31).",
-    "published":  "2026-12-12T17:57:21Z",
+    "version":  "3.4.0.33",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.33/XToolKCCSetup-3.4.0.33.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.33",
+    "notes":  "3.4.0.33: ghi log nen khong lam cham SOLIDWORKS, khong ghi log ra thu muc mang; goi bao loi co event.json va ma loi; goi chua gui duoc tu gui lai sau 5/15/60 phut.",
+    "published":  "2026-12-13T07:16:30Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "1F5ED0FE97B46BC3F5AD985A45AD5A8F4B11C3F4392CCCE75776B24B30A5C56B",
+                     "value":  "82161FE58CDD5F439C95A7AABBA1846ACB90618529C3C649EB1E3A96875D76BE",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
