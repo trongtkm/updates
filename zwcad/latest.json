@@ -1,17 +1,17 @@
 {
     "app":  "zwcad",
-    "version":  "1.4.40",
-    "url":  "https://github.com/trongtkm/updates/releases/download/zwcad-v1.4.40/ZWCADToolZwCadSetup_1.4.40.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/zwcad-v1.4.40",
-    "notes":  "IPLOT: t\u00f9y ch\u1ecdn in nh\u01b0 h\u1ed9p PLOT (\u00e1p chung m\u1ecdi tab), in qua PDF24 g\u1ed9p 1 file PDF; b\u1ed9 c\u00e0i k\u00e8m PDF24 Creator 9.20 (c\u00e0i im l\u1eb7ng n\u1ebfu ch\u01b0a c\u00f3).",
-    "published":  "2026-11-20T09:50:09Z",
+    "version":  "1.4.41",
+    "url":  "https://github.com/trongtkm/updates/releases/download/zwcad-v1.4.41/ZWCADToolZwCadSetup_1.4.41.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/zwcad-v1.4.41",
+    "notes":  "B\u00e1o l\u1ed7i t\u1ef1 \u0111\u1ed9ng: g\u1eedi b\u00e1o c\u00e1o l\u1ed7i v\u1ec1 ZwcadTool Server, l\u1ec7nh ZWBAOLOI v\u00e0 n\u00fat \u00abB\u00e1o l\u1ed7i\u00bb trong C\u00e0i \u0111\u1eb7t",
+    "published":  "2026-12-13T10:18:25Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "E85A49C4A31AEC3AE000B266D0AEA8C62EB1B41C047EBCDE3FA3DBB7433CF564",
+                     "value":  "FFC743AFE5D03D2FD902335A3BC7B272B9A215C559A6A1F58902E5EE1A312518",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
