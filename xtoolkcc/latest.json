@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.33",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.33/XToolKCCSetup-3.4.0.33.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.33",
-    "notes":  "3.4.0.33: ghi log nen khong lam cham SOLIDWORKS, khong ghi log ra thu muc mang; goi bao loi co event.json va ma loi; goi chua gui duoc tu gui lai sau 5/15/60 phut.",
-    "published":  "2026-12-13T07:16:30Z",
+    "version":  "3.4.0.34",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.34/XToolKCCSetup-3.4.0.34.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.34",
+    "notes":  "3.4.0.34: Ghi vao model: errorLog.txt chi ghi vao thu muc assembly khi co loi va tu hien len sau moi lan chay; log test (RenkeiDebug) chi luu tren may tram; sua bo cai ghi sai khoa tu bat add-in.",
+    "published":  "2026-12-13T11:27:26Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "82161FE58CDD5F439C95A7AABBA1846ACB90618529C3C649EB1E3A96875D76BE",
+                     "value":  "8B59D5A3E02B652454DFB499E507C3475323BBF08026368E9D3F945C1A3137F9",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
