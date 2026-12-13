@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.33",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.33/XToolProSetup-3.4.0.33.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.33",
-    "notes":  "3.4.0.33: ghi log nen khong lam cham SOLIDWORKS, khong ghi log ra thu muc mang; goi bao loi co event.json va ma loi; goi chua gui duoc tu gui lai sau 5/15/60 phut.",
-    "published":  "2026-12-13T07:14:11Z",
+    "version":  "3.4.0.34",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.34/XToolProSetup-3.4.0.34.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.34",
+    "notes":  "3.4.0.34: Ghi vao model: errorLog.txt chi ghi vao thu muc assembly khi co loi va tu hien len sau moi lan chay; log test (RenkeiDebug) chi luu tren may tram; sua bo cai ghi sai khoa tu bat add-in.",
+    "published":  "2026-12-13T11:25:21Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "8809C56DD3DBC8CAF151F0F41E78360DE3CB5F0DB5EAF2FB8AA9019D6926EB0A",
+                     "value":  "85BD44DF36F1F45295BA65E5966A404057B40D121A382EB589BF721EF6DC160D",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
