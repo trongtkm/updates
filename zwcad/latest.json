@@ -1,17 +1,17 @@
 {
     "app":  "zwcad",
-    "version":  "1.4.41",
-    "url":  "https://github.com/trongtkm/updates/releases/download/zwcad-v1.4.41/ZWCADToolZwCadSetup_1.4.41.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/zwcad-v1.4.41",
-    "notes":  "B\u00e1o l\u1ed7i t\u1ef1 \u0111\u1ed9ng: g\u1eedi b\u00e1o c\u00e1o l\u1ed7i v\u1ec1 ZwcadTool Server, l\u1ec7nh ZWBAOLOI v\u00e0 n\u00fat \u00abB\u00e1o l\u1ed7i\u00bb trong C\u00e0i \u0111\u1eb7t",
-    "published":  "2026-12-13T10:18:25Z",
+    "version":  "1.4.42",
+    "url":  "https://github.com/trongtkm/updates/releases/download/zwcad-v1.4.42/ZWCADToolZwCadSetup_1.4.42.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/zwcad-v1.4.42",
+    "notes":  "B\u00e1o l\u1ed7i t\u1ef1 \u0111\u1ed9ng g\u1eedi v\u1ec1 KCCServer (192.168.41.167:5253) thay v\u00ec m\u00e1y dokuwiki",
+    "published":  "2026-12-13T13:12:49Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "FFC743AFE5D03D2FD902335A3BC7B272B9A215C559A6A1F58902E5EE1A312518",
+                     "value":  "E40797BE346AD59C4F50EF9F48EC5A4CFD58F88832EA16621CFCA032C10BAF7E",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
