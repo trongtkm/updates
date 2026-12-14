@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.142.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.142.0/KCCManagerSetup-3.3.142.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.142.0",
-    "notes":  "3.3.142.0: chuyen tab khong con giat (giu lai giao dien tab da mo), bang dai cuon muot hon",
-    "published":  "2026-12-14T01:36:47Z",
+    "version":  "3.3.143.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.143.0/KCCManagerSetup-3.3.143.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.143.0",
+    "notes":  "3.3.143.0: khong bat hop \u0027A task was canceled\u0027 khi may chu tre/mat mang (chi bao nhe, tu tai lai)",
+    "published":  "2026-12-14T02:45:20Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "FE88EA06E4B6E7A2E1B9C3F59DDC8196CD11F2197351869C9BEEA6F904D950EC",
+                     "value":  "DB781F314C587AD3A9D2A227A3C4E83F77F5CF98439249B398BA96559712534A",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
