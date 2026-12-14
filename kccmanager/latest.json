@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.141.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.141.0/KCCManagerSetup-3.3.141.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.141.0",
-    "notes":  "Sua loi dang xuat roi dang nhap lai lien tuc hien \u8aad\u307f\u8fbc\u307f\u30a8\u30e9\u30fc (unauthorized)",
-    "published":  "2026-12-14T01:29:01Z",
+    "version":  "3.3.142.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.142.0/KCCManagerSetup-3.3.142.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.142.0",
+    "notes":  "3.3.142.0: chuyen tab khong con giat (giu lai giao dien tab da mo), bang dai cuon muot hon",
+    "published":  "2026-12-14T01:36:47Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "82E2CCDBB4ED2C4518471ACE9F63E620BE79D6FF92DA50759B26B1DA467253C8",
+                     "value":  "FE88EA06E4B6E7A2E1B9C3F59DDC8196CD11F2197351869C9BEEA6F904D950EC",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
