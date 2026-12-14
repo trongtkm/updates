@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.34",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.34/XToolKCCSetup-3.4.0.34.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.34",
-    "notes":  "3.4.0.34: Ghi vao model: errorLog.txt chi ghi vao thu muc assembly khi co loi va tu hien len sau moi lan chay; log test (RenkeiDebug) chi luu tren may tram; sua bo cai ghi sai khoa tu bat add-in.",
-    "published":  "2026-12-13T11:27:26Z",
+    "version":  "3.4.0.35",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.35/XToolKCCSetup-3.4.0.35.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.35",
+    "notes":  "3.4.0.35: Fixes from the full test on real jobs (SOLIDWORKS 2026): Save format no longer crashes SOLIDWORKS 2026 while AI learning is on; EASM/CSV export skips broken hidden components; Write to model: final BOM check much faster (52 s instead of 155-215 s on a 71-part job), Cancel honoured, parts with old stored paths from another PC found, units left modified by the run are saved, Bend Allowance no longer read as 0 after a reload.",
+    "published":  "2026-12-14T08:58:41Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "8B59D5A3E02B652454DFB499E507C3475323BBF08026368E9D3F945C1A3137F9",
+                     "value":  "920BDFE10F0AB886B1F3AA8CB5534EC12B5BC0AE7A9B8CCA301E25BD60567509",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
