@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.35",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.35/XToolProSetup-3.4.0.35.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.35",
-    "notes":  "3.4.0.35: Fixes from the full test on real jobs (SOLIDWORKS 2026): Save format no longer crashes SOLIDWORKS 2026 while AI learning is on; EASM/CSV export skips broken hidden components; Write to model: final BOM check much faster (52 s instead of 155-215 s on a 71-part job), Cancel honoured, parts with old stored paths from another PC found, units left modified by the run are saved, Bend Allowance no longer read as 0 after a reload.",
-    "published":  "2026-12-14T08:56:25Z",
+    "version":  "3.4.0.36",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.36/XToolProSetup-3.4.0.36.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.36",
+    "notes":  "3.4.0.36: Fixes from workstation error reports: Write to model asks for write access directly when a part was opened read-only, and says why a part cannot be written; Make 2D and Flatten + 2D report a kept existing drawing as kept, not as an error; a part whose 2D has no W/L no longer sends an error report; an update that was accepted but not installed is offered again at the next start.",
+    "published":  "2026-12-15T08:40:53Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "7B995DA62E5C76CADE70F712AE5E972CDE4BD316613108D52FDF6B30322AEBFA",
+                     "value":  "6BD7A75D1F6C08D492FFD5269FDB82BC0FB06C3F9F4FA00B98C3A5B949BE76FE",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
