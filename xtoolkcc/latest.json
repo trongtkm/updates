@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.35",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.35/XToolKCCSetup-3.4.0.35.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.35",
-    "notes":  "3.4.0.35: Fixes from the full test on real jobs (SOLIDWORKS 2026): Save format no longer crashes SOLIDWORKS 2026 while AI learning is on; EASM/CSV export skips broken hidden components; Write to model: final BOM check much faster (52 s instead of 155-215 s on a 71-part job), Cancel honoured, parts with old stored paths from another PC found, units left modified by the run are saved, Bend Allowance no longer read as 0 after a reload.",
-    "published":  "2026-12-14T08:58:41Z",
+    "version":  "3.4.0.36",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.36/XToolKCCSetup-3.4.0.36.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.36",
+    "notes":  "3.4.0.36: Fixes from workstation error reports: Write to model asks for write access directly when a part was opened read-only, and says why a part cannot be written; Make 2D and Flatten + 2D report a kept existing drawing as kept, not as an error; a part whose 2D has no W/L no longer sends an error report; an update that was accepted but not installed is offered again at the next start.",
+    "published":  "2026-12-15T08:43:07Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "920BDFE10F0AB886B1F3AA8CB5534EC12B5BC0AE7A9B8CCA301E25BD60567509",
+                     "value":  "56DBF15EF3254CA8C27C0B67A3E2D3FDFF23BCEEC0357B4E69C0BB107FA808EB",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
