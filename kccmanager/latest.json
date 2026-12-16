@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.148.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.148.0/KCCManagerSetup-3.3.148.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.148.0",
-    "notes":  "Leader duoc them/sua/xoa \u65e5\u5831 (\u8a2d\u8a08\u65e5\u5831/\u30d0\u30e9\u56f3\u65e5\u5831) cua thanh vien cung nhom. Can server 3.3.148.0.",
-    "published":  "2026-12-15T23:11:19Z",
+    "version":  "3.3.150.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.150.0/KCCManagerSetup-3.3.150.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.150.0",
+    "notes":  "3.3.150.0: \u4f5c\u696d\u7a2e\u5225 trong \u65e5\u5831 giu dung gia tri nguoi dung nhap; \u65e5\u5831 \u30d0\u30e9\u56f3 an \u624b\u914d\u756a\u53f7 da \u5b8c\u4e86; \u30d0\u30e9\u56f3\u624b\u914d\u756a\u53f7 cot \u6307\u793a\u66f8\u4f5c\u6210\u65e5/\u30d0\u30e9\u56f3\u7d0d\u671f hien dung nhu POP; server tu nhac thieu \u65e5\u5831 qua Chatwork",
+    "published":  "2026-12-16T03:08:55Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "6C329CEF0DD25B1296026CB302EA9FF9F9A6C07AC54D2AF3A270B82056FCE669",
+                     "value":  "BFD60EFA31DC2439B093D389CCED59E8FB49B4935A962D7E96C03EA72FB36171",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
