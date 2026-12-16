@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.152.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.152.0/KCCManagerSetup-3.3.152.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.152.0",
-    "notes":  "Tab \u96c6\u8a08\u30fb\u5206\u6790 trong \u8a2d\u8a08\u65e5\u5831: b\u1ea3ng \u5408\u8a08 theo k\u1ef3, bi\u1ec3u \u0111\u1ed3 so s\u00e1nh th\u00e1ng/n\u0103m, theo ng\u01b0\u1eddi, \u4f5c\u696d\u7a2e\u5225; xu\u1ea5t Excel",
-    "published":  "2026-12-16T08:58:40Z",
+    "version":  "3.3.153.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.153.0/KCCManagerSetup-3.3.153.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.153.0",
+    "notes":  "\u96c6\u8a08\u30fb\u5206\u6790: \u6642\u9593\u3092Excel\u300c\u5408\u8a08\u300d\u3068\u540c\u3058\u8acb\u6c42\u6642\u9593\u3067\u96c6\u8a08\uff08\u51fa\u529b\u6e08\u307f\u306e\u6708\u306f\u8acb\u6c42\u8a18\u9332\u3069\u304a\u308a\uff09",
+    "published":  "2026-12-16T09:43:12Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "2387B9716E9D0FB5681AF43709FBEA5864287E6B24E459365667ABE07B3C6E16",
+                     "value":  "C3313EC25DA58D4AAE0C3DA49BB2CC1A35BAB19B74AA4B0C04DB2AD2157EF09F",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
