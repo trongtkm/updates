@@ -1,17 +1,17 @@
 {
     "app": "kccmanager",
-    "version": "3.3.158.0",
-    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.158.0/KCCManagerSetup-3.3.158.0.exe",
-    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.158.0",
-    "notes": "\u65e5\u5831: dong da chon task/\u624b\u914d\u756a\u53f7 ma \u4f5c\u696d\u7a2e\u5225 = \u305d\u306e\u4ed6 hien do + canh bao",
-    "published": "2026-12-17T21:34:19Z",
+    "version": "3.3.160.0",
+    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.160.0/KCCManagerSetup-3.3.160.0.exe",
+    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.160.0",
+    "notes": "Xem truoc khi xuat Excel (sua o, ghi chu, lich su xuat luu tren server); chon phien ban cu de quay ve; \u4f5c\u696d\u7a2e\u5225 bat buoc o \u8a2d\u8a08\u30bf\u30b9\u30af/\u30d0\u30e9\u56f3\u624b\u914d\u756a\u53f7",
+    "published": "2026-12-17T22:46:50Z",
     "mandatory": {
         "value": false,
         "minVersion": null,
         "mode": 0
     },
     "checksum": {
-        "value": "0297F115655B7589D5DE23BB8D9716DBBB78DE9F80C17C8AEE509A429A3C0B75",
+        "value": "08EA1DC5720CE6E539211BB6473D53C390B4EB7D0EED37663B435E870834EE91",
         "hashingAlgorithm": "SHA256"
     }
 }
