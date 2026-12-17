@@ -1,17 +1,17 @@
 {
     "app": "kccmanager",
-    "version": "3.3.155.0",
-    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.155.0/KCCManagerSetup-3.3.155.0.exe",
-    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.155.0",
-    "notes": "Bang \u9032\u6357\u8868 hien ngay T7/CN/le mau cam; chi nhap gio ngay nghi khi co don tang ca hoac Leader/HR/Admin. Can server 3.3.155.0.",
-    "published": "2026-12-17T02:46:05Z",
+    "version": "3.3.157.0",
+    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.157.0/KCCManagerSetup-3.3.157.0.exe",
+    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.157.0",
+    "notes": "Bang Tai cong viec (\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u7ba1\u7406) doi theo ky dang xem; tab \u500b\u4eba\u8a55\u4fa1 trong \u96c6\u8a08\u30fb\u5206\u6790 \u8a2d\u8a08\u65e5\u5831",
+    "published": "2026-12-17T20:56:55Z",
     "mandatory": {
         "value": false,
         "minVersion": null,
         "mode": 0
     },
     "checksum": {
-        "value": "459521143EF02B1A97E5BD8ACEADD6627C60598078B77F4AD09B2D9AAA8ECE29",
+        "value": "053F8463387C8E203FD0D1D120840D973845CF6290DC5E967D3C3B6D3690CB36",
         "hashingAlgorithm": "SHA256"
     }
 }
