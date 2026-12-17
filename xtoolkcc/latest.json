@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.38",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.38/XToolKCCSetup-3.4.0.38.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.38",
-    "notes":  "3.4.0.38: Write to model: after a unit assembly was reloaded, its parts stay loaded in the main assembly, and a BOM row without a component finds its part file by name, so parts are no longer skipped with their old part number; if a part could not be written and its old number is now used by another part, the result message names both. EASM / CSV export suppresses only the topmost hidden components and restores them by live reference, to stop SOLIDWORKS hanging after the EASM was saved. Error reports no longer blame a session for the crash of an earlier SOLIDWORKS process, and closing SOLIDWORKS no longer sends a false error report. Flatten to DXF shows a compact progress bar while exporting and opens the full panel only when it is done.",
-    "published":  "2026-12-17T03:50:41Z",
+    "version":  "3.4.0.39",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.39/XToolKCCSetup-3.4.0.39.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.39",
+    "notes":  "3.4.0.39: The separate DXF progress window of 3.4.0.38 is removed; the status card of the Sync tab shows the progress instead, and the full DXF notice still opens when the export ends. The status card is hidden when nothing runs, appears while a command runs and hides 5 s after it ends (a result with errors stays until closed). Write to model, Drw to PDF, Drw to DXF, Flatten to DXF, Save format, Q-Codes and Replace Table show the item being processed and how many are done. Drw to DXF progress no longer overshoots when only some rows are ticked; Stop on the status card also stops Save format.",
+    "published":  "2026-12-17T04:54:34Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "A07EDA5E8D8B7CD1708D4FEFA466629275375F70C52E16CE1CBF99E1334A9B7A",
+                     "value":  "386F16DCA785FBA43A60104E50E8935EAFC7F632D213273D00EFE7E9B453CFD8",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
