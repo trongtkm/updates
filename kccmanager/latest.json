@@ -1,17 +1,17 @@
 {
-    "app":  "kccmanager",
-    "version":  "3.3.154.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.154.0/KCCManagerSetup-3.3.154.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.154.0",
-    "notes":  "3.3.154.0: Tab \u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u7ba1\u7406 \u003e Tai cong viec: bam o gio de xem/sua ke hoach tuan cua tung nguoi (bao loi qua 8h, qua 2h tang ca, trung gio). Gom ca tab \u96c6\u8a08\u30fb\u5206\u6790 cua \u8a2d\u8a08\u65e5\u5831",
-    "published":  "2026-12-17T01:58:26Z",
-    "mandatory":  {
-                      "value":  false,
-                      "minVersion":  null,
-                      "mode":  0
-                  },
-    "checksum":  {
-                     "value":  "865950E81BCC1F4979774CF21D39189F7F348199A126E716800B00FB03E7366A",
-                     "hashingAlgorithm":  "SHA256"
-                 }
+    "app": "kccmanager",
+    "version": "3.3.155.0",
+    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.155.0/KCCManagerSetup-3.3.155.0.exe",
+    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.155.0",
+    "notes": "Bang \u9032\u6357\u8868 hien ngay T7/CN/le mau cam; chi nhap gio ngay nghi khi co don tang ca hoac Leader/HR/Admin. Can server 3.3.155.0.",
+    "published": "2026-12-17T02:46:05Z",
+    "mandatory": {
+        "value": false,
+        "minVersion": null,
+        "mode": 0
+    },
+    "checksum": {
+        "value": "459521143EF02B1A97E5BD8ACEADD6627C60598078B77F4AD09B2D9AAA8ECE29",
+        "hashingAlgorithm": "SHA256"
+    }
 }
