@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.153.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.153.0/KCCManagerSetup-3.3.153.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.153.0",
-    "notes":  "\u96c6\u8a08\u30fb\u5206\u6790: \u6642\u9593\u3092Excel\u300c\u5408\u8a08\u300d\u3068\u540c\u3058\u8acb\u6c42\u6642\u9593\u3067\u96c6\u8a08\uff08\u51fa\u529b\u6e08\u307f\u306e\u6708\u306f\u8acb\u6c42\u8a18\u9332\u3069\u304a\u308a\uff09",
-    "published":  "2026-12-16T09:43:12Z",
+    "version":  "3.3.154.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.154.0/KCCManagerSetup-3.3.154.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.154.0",
+    "notes":  "3.3.154.0: Tab \u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u7ba1\u7406 \u003e Tai cong viec: bam o gio de xem/sua ke hoach tuan cua tung nguoi (bao loi qua 8h, qua 2h tang ca, trung gio). Gom ca tab \u96c6\u8a08\u30fb\u5206\u6790 cua \u8a2d\u8a08\u65e5\u5831",
+    "published":  "2026-12-17T01:58:26Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "C3313EC25DA58D4AAE0C3DA49BB2CC1A35BAB19B74AA4B0C04DB2AD2157EF09F",
+                     "value":  "865950E81BCC1F4979774CF21D39189F7F348199A126E716800B00FB03E7366A",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
