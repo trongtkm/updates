@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.39",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.39/XToolProSetup-3.4.0.39.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.39",
-    "notes":  "3.4.0.39: The separate DXF progress window of 3.4.0.38 is removed; the status card of the Sync tab shows the progress instead, and the full DXF notice still opens when the export ends. The status card is hidden when nothing runs, appears while a command runs and hides 5 s after it ends (a result with errors stays until closed). Write to model, Drw to PDF, Drw to DXF, Flatten to DXF, Save format, Q-Codes and Replace Table show the item being processed and how many are done. Drw to DXF progress no longer overshoots when only some rows are ticked; Stop on the status card also stops Save format.",
-    "published":  "2026-12-17T04:52:25Z",
+    "version":  "3.4.0.40",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.40/XToolProSetup-3.4.0.40.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.40",
+    "notes":  "3.4.0.40: DXF export opens showing the part (view and extents fit the flat pattern at 0,0, no Zoom Extents needed). Info text under the part scales with the part size (long side / 40, 2.5-150 mm) and sits right below it. Cut, mark and bend lines unchanged.",
+    "published":  "2026-12-17T10:48:02Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "B6920DC085F9C52D439ED847F4734E22BEDD62C96DF734D46EAAA8FA98E52F85",
+                     "value":  "A1DE80809A056C86DBA3A0E97DCA10480BF1A3DB9B7C9F53682EB35D010089BF",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
