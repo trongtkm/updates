@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.36",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.36/XToolKCCSetup-3.4.0.36.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.36",
-    "notes":  "3.4.0.36: Fixes from workstation error reports: Write to model asks for write access directly when a part was opened read-only, and says why a part cannot be written; Make 2D and Flatten + 2D report a kept existing drawing as kept, not as an error; a part whose 2D has no W/L no longer sends an error report; an update that was accepted but not installed is offered again at the next start.",
-    "published":  "2026-12-15T08:43:07Z",
+    "version":  "3.4.0.37",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.37/XToolKCCSetup-3.4.0.37.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.37",
+    "notes":  "3.4.0.37: Write to model no longer reports a save error when the drawing is new and was never saved: it finishes and asks to save the drawing; a real save failure names the file and the reason. Make 2D and Flatten + 2D: when SOLIDWORKS cannot create the flat pattern view, the part is rebuilt and the view is tried once more, and the message and log say what is wrong with the part. XToolPro installed in Program Files keeps its detailed log in the user profile, so error reports include it.",
+    "published":  "2026-12-17T01:47:46Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "56DBF15EF3254CA8C27C0B67A3E2D3FDFF23BCEEC0357B4E69C0BB107FA808EB",
+                     "value":  "0EC35CE5B3566EA6F0D92FAAA054A00CF33D94E0F8B11381959B247BC6B7802C",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
