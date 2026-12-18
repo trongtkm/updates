@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.40",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.40/XToolKCCSetup-3.4.0.40.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.40",
-    "notes":  "3.4.0.40: DXF export opens showing the part (view and extents fit the flat pattern at 0,0, no Zoom Extents needed). Info text under the part scales with the part size (long side / 40, 2.5-150 mm) and sits right below it. Cut, mark and bend lines unchanged.",
-    "published":  "2026-12-17T10:50:08Z",
+    "version":  "3.4.0.42",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.42/XToolKCCSetup-3.4.0.42.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.42",
+    "notes":  "3.4.0.42: When SOLIDWORKS closes by itself and the add-in is not involved, the add-in now sends a small report with facts from the Windows Application and System logs and the last memory / GDI sample, so the server can name the cause (graphics driver, low memory, shutdown, other add-in, SOLIDWORKS itself) and send a separate notice. Needs XToolPro Server 1.5.0 for the cause analysis; with an older server the report is only stored.",
+    "published":  "2026-12-18T19:26:24Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "35DE140468B2CC577D37683A26C89D8410083BD9EC7532F1C63D357DB3811F4C",
+                     "value":  "9311E7BF32E029BF770C490E719D4D48E90EFAACE2719638572CA639463AD683",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
