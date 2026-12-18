@@ -1,17 +1,17 @@
 {
     "app": "kccmanager",
-    "version": "3.3.161.0",
-    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.161.0/KCCManagerSetup-3.3.161.0.exe",
-    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.161.0",
-    "notes": "Xuat Excel: dieu kien xuat (ky, nhan vien, loai bao cao) nam ngay trong cua so xem truoc, bo hop chon nho",
-    "published": "2026-12-18T01:00:54Z",
+    "version": "3.3.162.0",
+    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.162.0/KCCManagerSetup-3.3.162.0.exe",
+    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.162.0",
+    "notes": "Xem truoc Excel: thu gon 2 cot trai/phai, nut \u5168\u4f53\u8868\u793a (F11) de xem full khung",
+    "published": "2026-12-18T01:55:07Z",
     "mandatory": {
         "value": false,
         "minVersion": null,
         "mode": 0
     },
     "checksum": {
-        "value": "F9651048EE0953F3EABEA9E9BB8B09CD5FF206A4CB892AA1D23C53131D492826",
+        "value": "3FF9C2404014CE828456D985F04AE8EDAE8023D29061004CDD212CD6AA11C3A9",
         "hashingAlgorithm": "SHA256"
     }
 }
