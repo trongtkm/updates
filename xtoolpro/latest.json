@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.40",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.40/XToolProSetup-3.4.0.40.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.40",
-    "notes":  "3.4.0.40: DXF export opens showing the part (view and extents fit the flat pattern at 0,0, no Zoom Extents needed). Info text under the part scales with the part size (long side / 40, 2.5-150 mm) and sits right below it. Cut, mark and bend lines unchanged.",
-    "published":  "2026-12-17T10:48:02Z",
+    "version":  "3.4.0.42",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.42/XToolProSetup-3.4.0.42.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.42",
+    "notes":  "3.4.0.42: When SOLIDWORKS closes by itself and the add-in is not involved, the add-in now sends a small report with facts from the Windows Application and System logs and the last memory / GDI sample, so the server can name the cause (graphics driver, low memory, shutdown, other add-in, SOLIDWORKS itself) and send a separate notice. Needs XToolPro Server 1.5.0 for the cause analysis; with an older server the report is only stored.",
+    "published":  "2026-12-18T19:24:08Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "A1DE80809A056C86DBA3A0E97DCA10480BF1A3DB9B7C9F53682EB35D010089BF",
+                     "value":  "23BD7127E1AF3119BD19A8EA92D29F4898A07FB09186DDA41E5789848D8D4941",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
