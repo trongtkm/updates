@@ -1,17 +1,17 @@
 {
     "app":  "pdmcad",
-    "version":  "3.6.12",
-    "url":  "https://github.com/trongtkm/updates/releases/download/pdmcad-v3.6.12/PDMCADSetup-3.6.12.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/pdmcad-v3.6.12",
-    "notes":  "Sua loi dong bo thu muc (404 Not Found khi dong bo mot thu muc; nay dong bo de quy moi cap thu muc con); Phat hanh ZIP tu tao thu muc Release neu du an chua co (vd. SHAREFILES); them menu chuot phai \u0027Nen ZIP\u0027.",
-    "published":  "2026-12-18T23:53:46Z",
+    "version":  "3.6.13",
+    "url":  "https://github.com/trongtkm/updates/releases/download/pdmcad-v3.6.13/PDMCADSetup-3.6.13.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/pdmcad-v3.6.13",
+    "notes":  "Icon PDM dang vector, bieu tuong phu = icon app; bo cai khong con lam treo Explorer; Lich su phien ban: nut Xem mo ban cu che do chi doc, lenh khong con bi ket.",
+    "published":  "2026-12-19T01:09:45Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "74B6E1DDF1F05B732F39B1CCA09806C4841DF7FE9D5B57D041A855CF9B88262D",
+                     "value":  "A4B70ED184CFEBCE09A57DAAA17F60C4FB22818D74E37128C2830566C28C51F9",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
