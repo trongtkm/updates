@@ -1,17 +1,17 @@
 {
     "app":  "nestingtool",
-    "version":  "0.1.95",
-    "url":  "https://github.com/trongtkm/updates/releases/download/nestingtool-v0.1.95/NestingTool_Setup_0.1.95.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/nestingtool-v0.1.95",
-    "notes":  "Nh\u1eadp DXF: t\u1ef1 \u0111\u1ecdc d\u00f2ng ch\u1eef MATERIAL / THICKNESS / QUANTITY trong b\u1ea3n v\u1ebd (nh\u1eadn c\u1ea3 MAT, THK, QTY, Q\u0027TY, V\u1eacT LI\u1ec6U, \u0110\u1ed8 D\u00c0Y, S\u1ed0 L\u01af\u1ee2NG; \u00abQTY 12\u00bb kh\u00f4ng c\u1ea7n d\u1ea5u hai ch\u1ea5m) v\u00e0o c\u1ed9t v\u1eadt li\u1ec7u, \u0111\u1ed9 d\u00e0y, s\u1ed1 l\u01b0\u1ee3ng. S\u1ed1 l\u01b0\u1ee3ng ghi b\u1eb1ng ch\u1eef thay cho s\u1ed1 \u1edf \u0111u\u00f4i t\u00ean file; qty.csv v\u1eabn \u0111\u01b0\u1ee3c \u01b0u ti\u00ean. K\u00e8m 0.1.93\u20130.1.94: n\u00e9t h\u1edf v\u00e0 n\u00e9t m\u00e0u v\u00e0ng l\u00e0 n\u00e9t kh\u1eafc laser.",
-    "published":  "2026-12-01T07:48:48Z",
+    "version":  "0.1.96",
+    "url":  "https://github.com/trongtkm/updates/releases/download/nestingtool-v0.1.96/NestingTool_Setup_0.1.96.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/nestingtool-v0.1.96",
+    "notes":  "L\u00f5i x\u1ebfp ph\u00f4i release-0196: \u1edf ch\u1ebf \u0111\u1ed9 Chu\u1ea9n v\u00e0 C\u00e2n b\u1eb1ng, khi c\u00e1c t\u1ea5m tr\u01b0\u1edbc c\u00f2n ch\u1ed7 tr\u1ed1ng v\u00e0 t\u1ea5m cu\u1ed1i \u00edt chi ti\u1ebft, l\u00f5i t\u1ef1 ch\u1ea1y kh\u00e2u d\u1ed3n t\u1ea5m cu\u1ed1i (tr\u01b0\u1edbc \u0111\u00e2y ch\u1ec9 c\u00f3 \u1edf T\u1ed1i \u0111a). \u0110o tr\u00ean 32 \u0111\u01a1n x\u01b0\u1edfng: 138 \u2192 135 t\u1ea5m, th\u1eddi gian g\u1ea7n nh\u01b0 gi\u1eef nguy\u00ean; c\u00e1c \u0111\u01a1n kh\u00e1c ch\u1ea1y nh\u01b0 c\u0169.",
+    "published":  "2026-12-19T12:52:35Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "02D7CF50383629357B7891FA507FF08BC91EBDE9861725E2529993D576CD3671",
+                     "value":  "87AC0664099B03C371A2FDCF61F008ECCE024255C006CBEC600114CA2B0E1DFF",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
