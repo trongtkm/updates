@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.164.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.164.0/KCCManagerSetup-3.3.164.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.164.0",
-    "notes":  "\u751f\u7523\u6027\u8a55\u4fa1 (Leader/HR): \u0111\u00e1nh gi\u00e1 n\u0103ng su\u1ea5t \u8a2d\u8a08 + \u30d0\u30e9\u56f3",
-    "published":  "2026-12-19T10:46:28Z",
+    "version":  "3.3.165.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.165.0/KCCManagerSetup-3.3.165.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.165.0",
+    "notes":  "Lo\u1ea1i Leader kh\u1ecfi \u0111\u00e1nh gi\u00e1 c\u00e1 nh\u00e2n (\u751f\u7523\u6027\u8a55\u4fa1, \u500b\u4eba\u8a55\u4fa1)",
+    "published":  "2026-12-19T12:16:18Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "D050C6758A66F3C9B08ABC895975293221B4DFCCD1A88A439A72FF2B90B7A338",
+                     "value":  "0A128DB4C5381D884D9EB557638EB47C45B66852EAB3F7036011C7A22D70B335",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
