@@ -1,17 +1,17 @@
 {
-    "app": "kccmanager",
-    "version": "3.3.163.0",
-    "url": "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.163.0/KCCManagerSetup-3.3.163.0.exe",
-    "changelog": "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.163.0",
-    "notes": "Xuat Excel: bo tuy chon \u5408\u8a08/\u96c6\u8a08\u5f62\u5f0f khong dung o \u65e5\u5831, an \u96c6\u8a08\uff08\u30bf\u30b9\u30af\u5225\uff09 o \u8a2d\u8a08\u65e5\u5831",
-    "published": "2026-12-18T07:48:07Z",
-    "mandatory": {
-        "value": false,
-        "minVersion": null,
-        "mode": 0
-    },
-    "checksum": {
-        "value": "C9DD7EAEE7C61E6372AE4795C2BAFA72A55D51E450388D52152C5B3731EDF0D1",
-        "hashingAlgorithm": "SHA256"
-    }
+    "app":  "kccmanager",
+    "version":  "3.3.164.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.164.0/KCCManagerSetup-3.3.164.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.164.0",
+    "notes":  "\u751f\u7523\u6027\u8a55\u4fa1 (Leader/HR): \u0111\u00e1nh gi\u00e1 n\u0103ng su\u1ea5t \u8a2d\u8a08 + \u30d0\u30e9\u56f3",
+    "published":  "2026-12-19T10:46:28Z",
+    "mandatory":  {
+                      "value":  false,
+                      "minVersion":  null,
+                      "mode":  0
+                  },
+    "checksum":  {
+                     "value":  "D050C6758A66F3C9B08ABC895975293221B4DFCCD1A88A439A72FF2B90B7A338",
+                     "hashingAlgorithm":  "SHA256"
+                 }
 }
