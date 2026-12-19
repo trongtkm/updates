@@ -1,17 +1,17 @@
 {
     "app":  "pdmcad",
-    "version":  "3.6.15",
-    "url":  "https://github.com/trongtkm/updates/releases/download/pdmcad-v3.6.15/PDMCADSetup-3.6.15.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/pdmcad-v3.6.15",
-    "notes":  "Sao l\u01b0u th\u1ed1ng nh\u1ea5t: m\u1ed9t lu\u1ed3ng duy nh\u1ea5t qua SyncEngine; t\u1ec7p ngo\u00e0i PDM v\u00e0o d\u1ef1 \u00e1n \u1ea9n \u0027Sao l\u01b0u m\u00e1y tr\u1ea1m\u0027; h\u00e0ng \u0111\u1ee3i 2 GB. C\u1ea7n server 3.7.1.",
-    "published":  "2026-12-19T07:54:07Z",
+    "version":  "3.6.16",
+    "url":  "https://github.com/trongtkm/updates/releases/download/pdmcad-v3.6.16/PDMCADSetup-3.6.16.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/pdmcad-v3.6.16",
+    "notes":  "N\u00fat C\u1eadp nh\u1eadt kh\u00f4ng c\u00f2n b\u1ecb che; khi c\u00f3 b\u1ea3n m\u1edbi, PDM CAD t\u1ef1 th\u00f4ng b\u00e1o 1 l\u1ea7n.",
+    "published":  "2026-12-19T15:13:14Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "AA30E845217B0DD154AC54E211967314FEA7334B5EAC137CF5CD8D52A768E0B7",
+                     "value":  "10663072515EAF0FDADBFD9F843EFCE85989F426CE9DB3AED7B900F88EC9E580",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
