@@ -1,17 +1,17 @@
 {
     "app":  "nestingtool",
-    "version":  "0.1.97",
-    "url":  "https://github.com/trongtkm/updates/releases/download/nestingtool-v0.1.97/NestingTool_Setup_0.1.97.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/nestingtool-v0.1.97",
-    "notes":  "Nhap/xuat: bang ket qua nhap file, dan so luong tu Excel (Ctrl+V), ho so may, tu luu va khoi phuc; xuat bo ho so cat mot lan bam (DXF, PDF, Excel, nhan, phoi thua, manifest), so lieu bao gia thong nhat, o so voi can duoi, mau ten file. Sua loi ban quyen hien Het han luc mo app du ma con han. Loi xep giu nguyen.",
-    "published":  "2026-12-20T14:05:13Z",
+    "version":  "0.1.98",
+    "url":  "https://github.com/trongtkm/updates/releases/download/nestingtool-v0.1.98/NestingTool_Setup_0.1.98.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/nestingtool-v0.1.98",
+    "notes":  "Them o Mach cat (kerf) trong khung Tam (mac dinh 0, ket qua xep giu nguyen) va tuy chon Bu kerf trong DXF (mac dinh tat, chi bat khi may khong tu bu G41/G42). Luu theo ho so may va phien.",
+    "published":  "2026-12-20T23:00:00Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "FB0A1C1435B058B6ABC70BCD51E22A46FE5ABC6232C024BF46BC8D6C4944EAE7",
+                     "value":  "3ED9EB576A1C55E79786B06CA8531AC9D8A560DBA7C311829E50DC0B7E2D0FA4",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
