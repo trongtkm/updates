@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.168.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.168.0/KCCManagerSetup-3.3.168.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.168.0",
-    "notes":  "\u751f\u7523\u6027\u8a55\u4fa1: \u8907\u6570\u62c5\u5f53\u30bf\u30b9\u30af\u3092\u5206\u62c5\u3067\u6309\u5206\u3001\u624b\u623b\u308a\u767b\u9332\uff08\u8a2d\u8a08\u30b0\u30eb\u30fc\u30d7\uff09\u3001\u624b\u623b\u308a\u4e00\u89a7\u30fbExcel\u51fa\u529b\u3001\u30e1\u30c3\u30bb\u30fc\u30b8\u306e\u30b0\u30eb\u30fc\u30d7\u5316\u6539\u5584\uff08\u5019\u88dc\uff09\u3001\u672a\u5272\u5f53\u30e1\u30c3\u30bb\u30fc\u30b8\u3092\u30ea\u30fc\u30c0\u30fc\u306b\u901a\u77e5",
-    "published":  "2026-12-20T03:29:24Z",
+    "version":  "3.3.169.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.169.0/KCCManagerSetup-3.3.169.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.169.0",
+    "notes":  "\u30c6\u30b9\u30c8\u4fee\u6b63\uff08\u5019\u88dc\u30dc\u30bf\u30f3\u306e\u6587\u5b57\u30b5\u30a4\u30ba\u3001\u624b\u623b\u308a\u4e00\u89a7\u306e\u671f\u9593\uff09",
+    "published":  "2026-12-20T11:25:45Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "9283642C04270FA8CF156688D70042F4494B55158F38BA540D85AA8D2EFD1577",
+                     "value":  "4FD73289018FB23326202BE34CB5A9B8757BEDFE766C7106B0DFCE7AD972363E",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
