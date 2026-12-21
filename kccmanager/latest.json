@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.170.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.170.0/KCCManagerSetup-3.3.170.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.170.0",
-    "notes":  "Nut tai lai bao du lieu cu (cham cam \u0027!\u0027), khong tu tai lai khi dang nhap lieu; nut tai lai de nhin hon",
-    "published":  "2026-12-21T01:41:52Z",
+    "version":  "3.3.172.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.172.0/KCCManagerSetup-3.3.172.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.172.0",
+    "notes":  "\u8a2d\u8a08\u30bf\u30b9\u30af: \u524d\u671f\u306e\u672a\u5b8c\u4e86\u30bf\u30b9\u30af\u3092\u8d64\u304f\u8868\u793a\uff08\u524d\u671f\u30c1\u30c3\u30d7\uff09; \u9032\u6357\u8868: \u4f5c\u696d\u8005\u5272\u5f53\u3067\u81ea\u52d5\u66f4\u65b0 + \u65e5\u4ed8\u30b9\u30af\u30ed\u30fc\u30eb",
+    "published":  "2026-12-21T02:44:55Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "52772BA4DDAD06FDAFA1D8B2092A108CA916E8DA20E3F45D47555F353B17828F",
+                     "value":  "B0F12D20E587986C10B9E894F2CF8B852651FC10143CAC935FC325DDB028748D",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
