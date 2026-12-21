@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.42",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.42/XToolKCCSetup-3.4.0.42.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.42",
-    "notes":  "3.4.0.42: When SOLIDWORKS closes by itself and the add-in is not involved, the add-in now sends a small report with facts from the Windows Application and System logs and the last memory / GDI sample, so the server can name the cause (graphics driver, low memory, shutdown, other add-in, SOLIDWORKS itself) and send a separate notice. Needs XToolPro Server 1.5.0 for the cause analysis; with an older server the report is only stored.",
-    "published":  "2026-12-18T19:26:24Z",
+    "version":  "3.4.0.43",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.43/XToolKCCSetup-3.4.0.43.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.43",
+    "notes":  "3.4.0.43: Material button on a new part that was never saved no longer reports a failure (material is applied, save the part yourself). Flatten to DXF: the DXF log now records each SOLIDWORKS call and is sent with the report when SOLIDWORKS closes during export, to find the cause of the crash seen on SGN10/SGN11. DXF output unchanged. Not yet tested inside SOLIDWORKS.",
+    "published":  "2026-12-21T04:57:00Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "9311E7BF32E029BF770C490E719D4D48E90EFAACE2719638572CA639463AD683",
+                     "value":  "472BD5CBB6AD503F900D14C4DD7CE90DB68270F0BDE8334944F30013267D50DC",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
