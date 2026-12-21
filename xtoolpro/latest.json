@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.5.0.1",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.1/XToolProSetup-3.5.0.1.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.1",
-    "notes":  "3.5.0.1: Update history and restore, like KCC Manager. Settings \u003e History (or Other versions... in the new-version box) lists released versions with their notes; pick an earlier one and Install this version to go back if a new version has a problem (SHA256 checked, installer runs after SOLIDWORKS closes). The last 3 downloaded installers are kept on this PC so restore works without Internet. A History on this PC tab records each update and restore. After a restore SOLIDWORKS does not ask again for the version you left. Not yet tested inside SOLIDWORKS.",
-    "published":  "2026-12-21T06:29:30Z",
+    "version":  "3.5.0.2",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.2/XToolProSetup-3.5.0.2.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.2",
+    "notes":  "3.5.0.2: Balloon tab - new option Balloon every unit (identical units too): every unit / part instance gets its own balloon, even with the same file and configuration. Off by default.",
+    "published":  "2026-12-21T09:41:56Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "9E9EE56A764D081FAD7B100593B016A646C50813FAC85FE32F65C574C2F3939E",
+                     "value":  "5E853D216ACBEA95079AFD91337EE63F2022F1557BF38D3738144B2A71B474AF",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
