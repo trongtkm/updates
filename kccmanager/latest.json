@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.169.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.169.0/KCCManagerSetup-3.3.169.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.169.0",
-    "notes":  "\u30c6\u30b9\u30c8\u4fee\u6b63\uff08\u5019\u88dc\u30dc\u30bf\u30f3\u306e\u6587\u5b57\u30b5\u30a4\u30ba\u3001\u624b\u623b\u308a\u4e00\u89a7\u306e\u671f\u9593\uff09",
-    "published":  "2026-12-20T11:25:45Z",
+    "version":  "3.3.170.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.170.0/KCCManagerSetup-3.3.170.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.170.0",
+    "notes":  "Nut tai lai bao du lieu cu (cham cam \u0027!\u0027), khong tu tai lai khi dang nhap lieu; nut tai lai de nhin hon",
+    "published":  "2026-12-21T01:41:52Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "4FD73289018FB23326202BE34CB5A9B8757BEDFE766C7106B0DFCE7AD972363E",
+                     "value":  "52772BA4DDAD06FDAFA1D8B2092A108CA916E8DA20E3F45D47555F353B17828F",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
