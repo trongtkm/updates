@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.185.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.185.0/KCCManagerSetup-3.3.185.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.185.0",
-    "notes":  "L\u1ecbch desktop: b\u1ea5m ng\u00e0y m\u1edf popup ghi \u65e5\u5831 / xin ngh\u1ec9 ph\u00e9p / t\u0103ng ca / ghi ch\u00fa ri\u00eang + nh\u1eafc l\u1ecbch; Leader xem l\u1ecbch c\u1ea3 nh\u00f3m; n\u1ec1n k\u00ednh m\u1edd / trong su\u1ed1t theo Windows; s\u1eeda \u65e5\u5831 \u30d0\u30e9\u56f3 kh\u00f4ng hi\u1ec7n tr\u00ean l\u1ecbch",
-    "published":  "2026-12-21T08:13:19Z",
+    "version":  "3.3.186.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.186.0/KCCManagerSetup-3.3.186.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.186.0",
+    "notes":  "L\u1ecbch desktop: ghi ch\u00fa l\u1eb7p l\u1ea1i h\u1eb1ng ng\u00e0y / h\u1eb1ng tu\u1ea7n / h\u1eb1ng th\u00e1ng, nh\u1eafc m\u1ed7i l\u1ea7n; th\u00f4ng b\u00e1o l\u1ed7i popup hi\u1ec7n m\u00e0u \u0111\u1ecf",
+    "published":  "2026-12-21T08:35:19Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "5E082ED83D04FD64FE8ECFE958DF9D3FC927035BA4CC39740769DAA6FC88F8C7",
+                     "value":  "4938C60029DEB6D316904E3F7928CCC902D35DA7DDDAB7CE6EFAE42079A59C7D",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
