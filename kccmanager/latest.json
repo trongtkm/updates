@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.183.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.183.0/KCCManagerSetup-3.3.183.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.183.0",
-    "notes":  "L\u1ecbch desktop (gi\u1ed1ng Desktop Calendar): b\u1eadt/t\u1eaft trong C\u00e0i \u0111\u1eb7t ho\u1eb7c menu khay; k\u00e9o \u0111\u1ed5i v\u1ecb tr\u00ed/k\u00edch th\u01b0\u1edbc, ch\u1ec9nh \u0111\u1ed9 \u0111\u1eadm n\u1ec1n, n\u1eb1m tr\u00ean desktop/th\u01b0\u1eddng/tr\u00ean c\u00f9ng; hi\u1ec7n \u65e5\u5831 \u0111\u00e3 ghi/ch\u01b0a ghi, \u4e88\u5b9a \u9032\u6357\u8868, \u7d0d\u671f, \u6709\u7d66, \u6b8b\u696d; b\u1ea5m \u0111\u00fap ng\u00e0y m\u1edf \u500b\u4eba\u65e5\u5831, b\u1ea5m vi\u1ec7c m\u1edf \u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u7ba1\u7406.",
-    "published":  "2026-12-21T07:03:35Z",
+    "version":  "3.3.185.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.185.0/KCCManagerSetup-3.3.185.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.185.0",
+    "notes":  "L\u1ecbch desktop: b\u1ea5m ng\u00e0y m\u1edf popup ghi \u65e5\u5831 / xin ngh\u1ec9 ph\u00e9p / t\u0103ng ca / ghi ch\u00fa ri\u00eang + nh\u1eafc l\u1ecbch; Leader xem l\u1ecbch c\u1ea3 nh\u00f3m; n\u1ec1n k\u00ednh m\u1edd / trong su\u1ed1t theo Windows; s\u1eeda \u65e5\u5831 \u30d0\u30e9\u56f3 kh\u00f4ng hi\u1ec7n tr\u00ean l\u1ecbch",
+    "published":  "2026-12-21T08:13:19Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "17740F1DBE803CDE2E0C060C442A552A8291754F1E116E4EB103EB36378A6488",
+                     "value":  "5E082ED83D04FD64FE8ECFE958DF9D3FC927035BA4CC39740769DAA6FC88F8C7",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
