@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.187.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.187.0/KCCManagerSetup-3.3.187.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.187.0",
-    "notes":  "L\u1ecbch desktop: Leader th\u1ea5y \u0111\u01a1n \u6b8b\u696d c\u1ea3 nh\u00f3m; n\u00fat ghim kho\u00e1 l\u1ecbch (b\u1ea5m \u0111\u00fap m\u1edbi s\u1eeda); r\u00ea chu\u1ed9t v\u00e0o l\u1ecbch n\u1ec1n \u0111\u1eadm h\u01a1n",
-    "published":  "2026-12-21T09:20:23Z",
+    "version":  "3.3.189.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.189.0/KCCManagerSetup-3.3.189.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.189.0",
+    "notes":  "3.3.189.0: \u00d4 nh\u1eadp gi\u1edd \u0111\u00e3 c\u00f3 gi\u1edd t\u00f4 n\u1ec1n xanh l\u00e1 (k\u1ebf ho\u1ea1ch tu\u1ea7n, \u9032\u6357\u8868, khung s\u1eeda h\u1ea1ng m\u1ee5c, popup Gantt). L\u1ecbch desktop: nh\u00e3n/popup theo ng\u00f4n ng\u1eef, k\u00e9o 4 c\u1ea1nh \u0111\u1ed5i k\u00edch th\u01b0\u1edbc, nh\u1eafc ghi ch\u00fa hi\u1ec7n gi\u1eefa m\u00e0n h\u00ecnh.",
+    "published":  "2026-12-21T09:57:36Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "38B5E9BC6B1F21D5DDB370A4C56D05221F8AA3D06EE7CD6AE8EC9B9ACB94E43F",
+                     "value":  "88ECCEFBFD92532CBE2074E4CDDE293C3F5386644F451DD08EC8A8FDF64CEDBF",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
