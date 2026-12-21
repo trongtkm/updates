@@ -1,17 +1,17 @@
 {
     "app":  "pdmcad",
-    "version":  "3.6.17",
-    "url":  "https://github.com/trongtkm/updates/releases/download/pdmcad-v3.6.17/PDMCADSetup-3.6.17.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/pdmcad-v3.6.17",
-    "notes":  "T\u1ef1 t\u1ea1o th\u01b0 m\u1ee5c: t\u1ea1o \u0111\u1ee7 th\u01b0 m\u1ee5c con d\u01b0\u1edbi Workspace, ch\u1ec9 cho nh\u00f3m \u8a2d\u8a08 (kh\u00f4ng t\u1ea1o cho \u30d0\u30e9\u56f3). C\u1ea7n server 3.7.2.",
-    "published":  "2026-12-21T02:01:42Z",
+    "version":  "3.6.18",
+    "url":  "https://github.com/trongtkm/updates/releases/download/pdmcad-v3.6.18/PDMCADSetup-3.6.18.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/pdmcad-v3.6.18",
+    "notes":  "PDM CAD 3.6.18: Ph\u00e1t h\u00e0nh/N\u00e9n ZIP ch\u1edd server t\u1edbi 30 ph\u00fat (kh\u00f4ng c\u00f2n b\u00e1o l\u1ed7i h\u1ec7 th\u1ed1ng khi g\u00f3i l\u1edbn); t\u00ean g\u00f3i d\u00f9ng t\u00ean d\u1ef1 \u00e1n khi kh\u00f4ng c\u00f3 \u73fe\u5834\u540d.",
+    "published":  "2026-12-21T04:13:38Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "F7716B5D496C48EDCDFD5DEC7A8A7E6C452BDE33DB85F0D54910B76E72E31553",
+                     "value":  "65E0BC98711BCCEB632059246990CB03098E6E36058F7B58A4C4737D2FAC2595",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
