@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.4.0.43",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.4.0.43/XToolProSetup-3.4.0.43.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.4.0.43",
-    "notes":  "3.4.0.43: Material button on a new part that was never saved no longer reports a failure (material is applied, save the part yourself). Flatten to DXF: the DXF log now records each SOLIDWORKS call and is sent with the report when SOLIDWORKS closes during export, to find the cause of the crash seen on SGN10/SGN11. DXF output unchanged. Not yet tested inside SOLIDWORKS.",
-    "published":  "2026-12-21T04:54:37Z",
+    "version":  "3.5.0.1",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.1/XToolProSetup-3.5.0.1.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.1",
+    "notes":  "3.5.0.1: Update history and restore, like KCC Manager. Settings \u003e History (or Other versions... in the new-version box) lists released versions with their notes; pick an earlier one and Install this version to go back if a new version has a problem (SHA256 checked, installer runs after SOLIDWORKS closes). The last 3 downloaded installers are kept on this PC so restore works without Internet. A History on this PC tab records each update and restore. After a restore SOLIDWORKS does not ask again for the version you left. Not yet tested inside SOLIDWORKS.",
+    "published":  "2026-12-21T06:29:30Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "332BFF25B3389EF5E79A7F88BC23A258E475F028545455B3ADF04C5187FF43A6",
+                     "value":  "9E9EE56A764D081FAD7B100593B016A646C50813FAC85FE32F65C574C2F3939E",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
