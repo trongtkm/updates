@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.172.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.172.0/KCCManagerSetup-3.3.172.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.172.0",
-    "notes":  "\u8a2d\u8a08\u30bf\u30b9\u30af: \u524d\u671f\u306e\u672a\u5b8c\u4e86\u30bf\u30b9\u30af\u3092\u8d64\u304f\u8868\u793a\uff08\u524d\u671f\u30c1\u30c3\u30d7\uff09; \u9032\u6357\u8868: \u4f5c\u696d\u8005\u5272\u5f53\u3067\u81ea\u52d5\u66f4\u65b0 + \u65e5\u4ed8\u30b9\u30af\u30ed\u30fc\u30eb",
-    "published":  "2026-12-21T02:44:55Z",
+    "version":  "3.3.174.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.174.0/KCCManagerSetup-3.3.174.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.174.0",
+    "notes":  "Tang toc tai du lieu: bot tai lai dong loat, dung lai du lieu khong doi (can server 3.3.174.0 de nhanh nhat)",
+    "published":  "2026-12-21T03:08:58Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "B0F12D20E587986C10B9E894F2CF8B852651FC10143CAC935FC325DDB028748D",
+                     "value":  "E2C6672078BDFBFA4D11FA8EB33D1D20F950999DAF1CBC77A4A85DD9F9B14DE8",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
