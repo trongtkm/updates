@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.4.0.43",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.4.0.43/XToolKCCSetup-3.4.0.43.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.4.0.43",
-    "notes":  "3.4.0.43: Material button on a new part that was never saved no longer reports a failure (material is applied, save the part yourself). Flatten to DXF: the DXF log now records each SOLIDWORKS call and is sent with the report when SOLIDWORKS closes during export, to find the cause of the crash seen on SGN10/SGN11. DXF output unchanged. Not yet tested inside SOLIDWORKS.",
-    "published":  "2026-12-21T04:57:00Z",
+    "version":  "3.5.0.1",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.5.0.1/XToolKCCSetup-3.5.0.1.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.5.0.1",
+    "notes":  "3.5.0.1: Update history and restore, like KCC Manager. Settings \u003e History (or Other versions... in the new-version box) lists released versions with their notes; pick an earlier one and Install this version to go back if a new version has a problem (SHA256 checked, installer runs after SOLIDWORKS closes). The last 3 downloaded installers are kept on this PC so restore works without Internet. A History on this PC tab records each update and restore. After a restore SOLIDWORKS does not ask again for the version you left. Not yet tested inside SOLIDWORKS.",
+    "published":  "2026-12-21T06:31:40Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "472BD5CBB6AD503F900D14C4DD7CE90DB68270F0BDE8334944F30013267D50DC",
+                     "value":  "509AD1EB2EAC63DC7FFFDF452D46EA41C0CC342FC24ECB0DFC2CA48022625D9E",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
