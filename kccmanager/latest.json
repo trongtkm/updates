@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.176.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.176.0/KCCManagerSetup-3.3.176.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.176.0",
-    "notes":  "3.3.176.0: T\u0103ng ca T7/CN/l\u1ec5 tr\u1eeb ngh\u1ec9 tr\u01b0a 12-13 + l\u00e0m tr\u00f2n block 1h \u1edf m\u1ecdi m\u00e0n h\u00ecnh/Excel; ch\u1ec9 t\u00ednh l\u01b0\u01a1ng khi Leader/HR x\u00e1c nh\u1eadn (c\u1ea7n server 3.3.176.0); \u6709\u7d66 tr\u00edch xu\u1ea5t ng\u00e0y ngh\u1ec9 ph\u00e9p theo th\u00e1ng/n\u0103m + t\u00ednh ph\u00e9p t\u1eebng th\u00e1ng.",
-    "published":  "2026-12-21T03:51:08Z",
+    "version":  "3.3.177.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.177.0/KCCManagerSetup-3.3.177.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.177.0",
+    "notes":  "S\u1eeda l\u1ed7i h\u1ed9p \u0027TimeSpan overflowed\u0027 hi\u1ec7n li\u00ean t\u1ee5c khi t\u1ef1 t\u1ea3i l\u1ea1i d\u1eef li\u1ec7u (l\u1ed7i t\u1eeb 3.3.174.0)",
+    "published":  "2026-12-21T04:06:51Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "129F00BB015E7D725EE880076D3C6BB5FC4FBB88AA36D8A689D8429A56515F6E",
+                     "value":  "882F6B9E50351979494659AFE3CE5D5BEC621C4D9A05A5F9537522BFF963FFBF",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
