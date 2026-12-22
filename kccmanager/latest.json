@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.191.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.191.0/KCCManagerSetup-3.3.191.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.191.0",
-    "notes":  "B\u1ea3n tin Chatwork 2 l\u1ea7n/ng\u00e0y (11:30/16:30) cho Leader \u8a2d\u8a08: th\u1ebb ghim tab \u901a\u77e5, khung tr\u01b0\u1ee3t, huy hi\u1ec7u, n\u00fat \u5b8c\u4e86",
-    "published":  "2026-12-22T03:26:04Z",
+    "version":  "3.3.192.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.192.0/KCCManagerSetup-3.3.192.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.192.0",
+    "notes":  "Lich desktop: lich nghi / ngay lam bu HR vua sua hien ngay, khong phai cho 10 phut.",
+    "published":  "2026-12-22T03:50:31Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "8CB966F20728B3A3ED5F120082DAF90A634037109C5177959A824894F387957F",
+                     "value":  "8F7CD786DC1A6E5CF0A969884694956A73C5BC3CC28C4F3A7A3EE6F3E27F5515",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
