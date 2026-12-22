@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.193.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.193.0/KCCManagerSetup-3.3.193.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.193.0",
-    "notes":  "\u4f1a\u793e\u30ab\u30ec\u30f3\u30c0\u30fc\u8a2d\u5b9a: s\u1eeda n\u00fat \u623b\u308b (quay l\u1ea1i) b\u1ecb m\u1edd, kh\u00f4ng b\u1ea5m \u0111\u01b0\u1ee3c.",
-    "published":  "2026-12-22T09:48:01Z",
+    "version":  "3.3.194.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.194.0/KCCManagerSetup-3.3.194.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.194.0",
+    "notes":  "T\u1ea3i d\u1eef li\u1ec7u nhanh h\u01a1n, nh\u1eb9 server h\u01a1n: m\u1ed7i tab ch\u1ec9 t\u1ea3i khi m\u1edf l\u1ea7n \u0111\u1ea7u, tab \u0111ang b\u1ecb che kh\u00f4ng t\u1ef1 t\u1ea3i l\u1ea1i.",
+    "published":  "2026-12-22T19:54:40Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "2C2F96C0F57E4A52F27A3B7707CC4B3C5C9A64E77B0744262E9D3B2CCB134693",
+                     "value":  "361B005BF29D8EAE87A4709FD775FE52E333B874CA903CC2F0438A0DE4BE78BE",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
