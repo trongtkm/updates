@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.5.0.2",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.5.0.2/XToolKCCSetup-3.5.0.2.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.5.0.2",
-    "notes":  "3.5.0.2: Balloon tab - new option Balloon every unit (identical units too): every unit / part instance gets its own balloon, even with the same file and configuration. Off by default.",
-    "published":  "2026-12-21T09:44:02Z",
+    "version":  "3.5.0.3",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.5.0.3/XToolKCCSetup-3.5.0.3.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.5.0.3",
+    "notes":  "3.5.0.3: Flatten + 2D and Make 2D run on the shared drawing core SwCore (same code as SWITool): the flat pattern is checked against the 3D part and a part that fails is put back and reported. Set UseSharedDrawingCore to false in LinkToPartSettings.json to use the previous code. Balloon tab uses the shared core too.",
+    "published":  "2026-12-22T02:46:31Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "A5867B2E310422FEBDE59B05660DC1D76593D0AAA63A0461DC0FFFA48F3DBC15",
+                     "value":  "2F4ECD83FC6B8BD82ED35CC947542B9E4EAB280FEAF483A8F224559E50F90AC1",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
