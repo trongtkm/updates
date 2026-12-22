@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.5.0.3",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.3/XToolProSetup-3.5.0.3.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.3",
-    "notes":  "3.5.0.3: Flatten + 2D and Make 2D run on the shared drawing core SwCore (same code as SWITool): the flat pattern is checked against the 3D part and a part that fails is put back and reported. Set UseSharedDrawingCore to false in LinkToPartSettings.json to use the previous code. Balloon tab uses the shared core too.",
-    "published":  "2026-12-22T02:44:08Z",
+    "version":  "3.5.0.4",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.4/XToolProSetup-3.5.0.4.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.4",
+    "notes":  "3.5.0.4: Balloon tab: writing balloons gives the same positions every time the drawing is opened (and the same as SWITool); after balloons are moved the real arrow points are read again and the view is re-arranged when an arrow slid and made leaders cross; Write when every item already has a balloon returns at once instead of reading the whole assembly again.",
+    "published":  "2026-12-22T03:11:00Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "CD3F6F25FDAAB513F69E1733B078B48B77F9652C9171C61F623B51365357F1FA",
+                     "value":  "BA9EE51FAD4745CC92A8A2C09A1D4EE5B6E5FBBAD43EF8C0D5B4B47D4E23C8B8",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
