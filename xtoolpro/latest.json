@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.5.0.4",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.4/XToolProSetup-3.5.0.4.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.4",
-    "notes":  "3.5.0.4: Balloon tab: writing balloons gives the same positions every time the drawing is opened (and the same as SWITool); after balloons are moved the real arrow points are read again and the view is re-arranged when an arrow slid and made leaders cross; Write when every item already has a balloon returns at once instead of reading the whole assembly again.",
-    "published":  "2026-12-22T03:11:00Z",
+    "version":  "3.5.0.7",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.7/XToolProSetup-3.5.0.7.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.7",
+    "notes":  "3.5.0.7: Help: an HTML guide for every command, opened from the ? button, F1 and the ribbon (first public release of the guide from 3.5.0.6). Make 2D profile drawings: fixed wrong heights on curved bars; each dimension is checked against the 3D body before it is kept. Read-only parts no longer stop at the Save As window; drawings save silently. Bend deduction table: only a newer copy of the same-named table is accepted. CSV export: new option to write the \u5408\u756a column (off by default).",
+    "published":  "2026-12-23T11:41:49Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "BA9EE51FAD4745CC92A8A2C09A1D4EE5B6E5FBBAD43EF8C0D5B4B47D4E23C8B8",
+                     "value":  "29248274D982E8DFD5D94E199329F67A5B7C9B9CDD2094ED52D07E01BCE11022",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
