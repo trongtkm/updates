@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.5.0.4",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.5.0.4/XToolKCCSetup-3.5.0.4.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.5.0.4",
-    "notes":  "3.5.0.4: Balloon tab: writing balloons gives the same positions every time the drawing is opened (and the same as SWITool); after balloons are moved the real arrow points are read again and the view is re-arranged when an arrow slid and made leaders cross; Write when every item already has a balloon returns at once instead of reading the whole assembly again.",
-    "published":  "2026-12-22T03:13:04Z",
+    "version":  "3.5.0.7",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.5.0.7/XToolKCCSetup-3.5.0.7.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.5.0.7",
+    "notes":  "3.5.0.7: Help: an HTML guide for every command, opened from the ? button, F1 and the ribbon (first public release of the guide from 3.5.0.6). Make 2D profile drawings: fixed wrong heights on curved bars; each dimension is checked against the 3D body before it is kept. Read-only parts no longer stop at the Save As window; drawings save silently. Bend deduction table: only a newer copy of the same-named table is accepted. CSV export: new option to write the \u5408\u756a column (off by default).",
+    "published":  "2026-12-23T11:44:38Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "DAB758C6AD6AEDF2D082D2310C36EB27331E0EE9C836CFA8A98695C84F5D4A46",
+                     "value":  "B5B7EA8C1CEAC23765196C1DA10EDACC3EF3F6F561411CC0464A7D887C382E08",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
