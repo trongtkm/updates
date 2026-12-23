@@ -1,17 +1,17 @@
 {
     "app":  "nestingtool",
-    "version":  "0.1.98",
-    "url":  "https://github.com/trongtkm/updates/releases/download/nestingtool-v0.1.98/NestingTool_Setup_0.1.98.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/nestingtool-v0.1.98",
-    "notes":  "Them o Mach cat (kerf) trong khung Tam (mac dinh 0, ket qua xep giu nguyen) va tuy chon Bu kerf trong DXF (mac dinh tat, chi bat khi may khong tu bu G41/G42). Luu theo ho so may va phien.",
-    "published":  "2026-12-20T23:00:00Z",
+    "version":  "0.1.99",
+    "url":  "https://github.com/trongtkm/updates/releases/download/nestingtool-v0.1.99/NestingTool_Setup_0.1.99.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/nestingtool-v0.1.99",
+    "notes":  "L\u00f5i x\u1ebfp m\u1edbi: ch\u1ebf \u0111\u1ed9 Chu\u1ea9n nhanh h\u01a1n kho\u1ea3ng 26 %, C\u00e2n b\u1eb1ng nhanh h\u01a1n kho\u1ea3ng 38 % (\u0111o tr\u00ean 32 v\u00e0 12 \u0111\u01a1n x\u01b0\u1edfng). T\u1ed1n \u00edt ph\u00f4i h\u01a1n kho\u1ea3ng 1 % tr\u00ean c\u00e1c \u0111\u01a1n \u0111\u00e3 \u0111o. Hai \u0111\u01a1n l\u1edbn 590 v\u00e0 745 gi\u1eef nguy\u00ean s\u1ed1 t\u1ea5m.",
+    "published":  "2026-12-23T10:15:53Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "3ED9EB576A1C55E79786B06CA8531AC9D8A560DBA7C311829E50DC0B7E2D0FA4",
+                     "value":  "BC3FB57981C115C3C44BD4B9ECB168A471251FF7F39278A658974E1AC04566CF",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
