@@ -1,17 +1,17 @@
 {
     "app":  "zwcad",
-    "version":  "1.4.48",
-    "url":  "https://github.com/trongtkm/updates/releases/download/zwcad-v1.4.48/ZWCADToolZwCadSetup_1.4.48.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/zwcad-v1.4.48",
-    "notes":  "Giao di\u1ec7n m\u1edbi cho to\u00e0n b\u1ed9 add-in: b\u1ea3ng c\u00f4ng c\u1ee5 c\u00f3 \u00f4 t\u00ecm l\u1ec7nh, tab Hay d\u00f9ng, icon ri\u00eang cho t\u1eebng tab; c\u1eeda s\u1ed5 th\u1ed1ng nh\u1ea5t ki\u1ec3u d\u00e1ng, c\u00f3 h\u01b0\u1edbng d\u1eabn t\u1ea1i ch\u1ed7 (n\u00fat \u00ab?\u00bb, F1) v\u00e0 t\u1ef1 v\u1eeba m\u00e0n h\u00ecnh ph\u00f3ng 125\u2013150%; trang h\u01b0\u1edbng d\u1eabn c\u00f3 \u1ea3nh m\u1edbi",
-    "published":  "2026-12-23T07:01:56Z",
+    "version":  "1.4.49",
+    "url":  "https://github.com/trongtkm/updates/releases/download/zwcad-v1.4.49/ZWCADToolZwCadSetup_1.4.49.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/zwcad-v1.4.49",
+    "notes":  "Chuy\u1ec3n \u0111\u1ed5i JWW \u21c4 DWG/DXF ch\u00ednh x\u00e1c h\u01a1n: gi\u1eef \u0111\u00fang layer, ki\u1ec3u n\u00e9t, m\u00e0u, block v\u00e0 thu\u1ed9c t\u00ednh; h\u00ecnh h\u1ecdc kh\u00f4ng b\u1ecb l\u1ec7ch; JWW \u2192 DWG \u2192 JWW gi\u1eef t\u1ec9 l\u1ec7 v\u00e0 kh\u1ed5 gi\u1ea5y c\u1ee7a file g\u1ed1c",
+    "published":  "2026-12-23T14:54:52Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "815EB0C8B56033883306892D2584FE823180F1B1651BF4EEFD2DCE6B9636656A",
+                     "value":  "A043322BC0071479F015F180E2DE74A60F345FE93D185BFC110EDCABD21E9E2D",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
