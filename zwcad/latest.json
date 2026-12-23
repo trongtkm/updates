@@ -1,17 +1,17 @@
 {
     "app":  "zwcad",
-    "version":  "1.4.47",
-    "url":  "https://github.com/trongtkm/updates/releases/download/zwcad-v1.4.47/ZWCADToolZwCadSetup_1.4.47.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/zwcad-v1.4.47",
-    "notes":  "N\u00fat \u00ab?\u00bb tr\u00ean b\u1ea3ng ZWCADTool m\u1edf h\u01b0\u1edbng d\u1eabn s\u1eed d\u1ee5ng to\u00e0n b\u1ed9 l\u1ec7nh (c\u00f3 h\u00ecnh, kh\u00f4ng c\u1ea7n m\u1ea1ng)",
-    "published":  "2026-12-22T06:57:40Z",
+    "version":  "1.4.48",
+    "url":  "https://github.com/trongtkm/updates/releases/download/zwcad-v1.4.48/ZWCADToolZwCadSetup_1.4.48.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/zwcad-v1.4.48",
+    "notes":  "Giao di\u1ec7n m\u1edbi cho to\u00e0n b\u1ed9 add-in: b\u1ea3ng c\u00f4ng c\u1ee5 c\u00f3 \u00f4 t\u00ecm l\u1ec7nh, tab Hay d\u00f9ng, icon ri\u00eang cho t\u1eebng tab; c\u1eeda s\u1ed5 th\u1ed1ng nh\u1ea5t ki\u1ec3u d\u00e1ng, c\u00f3 h\u01b0\u1edbng d\u1eabn t\u1ea1i ch\u1ed7 (n\u00fat \u00ab?\u00bb, F1) v\u00e0 t\u1ef1 v\u1eeba m\u00e0n h\u00ecnh ph\u00f3ng 125\u2013150%; trang h\u01b0\u1edbng d\u1eabn c\u00f3 \u1ea3nh m\u1edbi",
+    "published":  "2026-12-23T07:01:56Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "548D62D8B8173D9B1CA3B9A3DA2A53F3D6BF1D878929EAF3AE713595B5497E8B",
+                     "value":  "815EB0C8B56033883306892D2584FE823180F1B1651BF4EEFD2DCE6B9636656A",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
