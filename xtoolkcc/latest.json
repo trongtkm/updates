@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.5.0.8",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.5.0.8/XToolKCCSetup-3.5.0.8.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.5.0.8",
-    "notes":  "3.5.0.8: New look of the task pane and its windows, with an icon on every tab, a guide bar at the bottom that shows the steps of the button under the mouse, and a ? button in the windows. The Help guide is now in Vietnamese, Japanese and English and opens in the language of the add-in. Ura color: the button now writes the color into every configuration of the part, the flat pattern included, and repairs configurations where the matching face has lost it; a new button beside it removes every ura color from all configurations. Flatten to DXF: the memory of SOLIDWORKS grows more slowly in long exports, and Stop ends the export right after the current part; the DXF files are the same as before. Quick DXF: a window left open from another drawing no longer exports the old list into the new folder. Known problems: SOLIDWORKS can still close by itself during Flatten to DXF; on the test PC SOLIDWORKS 2026 sometimes crashed when switching configurations, also without the ura buttons, so save the part before using them; Flatten + 2D can take 10-15 % longer per part than 3.5.0.4. Tested on SOLIDWORKS 2026; not yet tested on SOLIDWORKS 2024.",
-    "published":  "2026-12-24T04:21:59Z",
+    "version":  "3.5.0.9",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.5.0.9/XToolKCCSetup-3.5.0.9.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.5.0.9",
+    "notes":  "3.5.0.9: Pack and Go: new panel with four ways to copy (rename by several rules, several sets at once, to another folder, backup as a folder or zip); the new names are shown at once, drawings that read another model are found and left unticked, and the new set is checked after copying. Save to Next and Rename also leave out such drawings and say so in the report. Write to model: when an order number has several orders in KCCManager a window lets you choose one, the newest is on top. Templates: an update no longer overwrites the swTemplete folder; only its Draw folder is replaced by the new set, once, in this version, and the old Draw templates are first copied to the folder swTempleteBackup inside the install folder. New button in Settings to rewrite the default templates, with a backup first. Help guide: new topics for all of these in Vietnamese, Japanese and English. Known problems: SOLIDWORKS can still close by itself or stop responding during Flatten to DXF, and can close when switching configurations; save your work first. Tested on SOLIDWORKS 2026; not yet tested on SOLIDWORKS 2024.",
+    "published":  "2026-12-24T05:20:32Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "8A66F2D04E77EF755AF913FA063AFF3AC7C5D8129E99CE385483ECE641095DAB",
+                     "value":  "FC23399A83166397AA79371E8B20D858ED0E9C54AC1FCF186C4762CAB794B4B9",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
