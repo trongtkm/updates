@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.198.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.198.0/KCCManagerSetup-3.3.198.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.198.0",
-    "notes":  "L\u1ecbch desktop: tab \u6b8b\u696d hi\u1ec7n \u0111\u1ee7 task \u0111\u01b0\u1ee3c giao, g\u1ed3m c\u1ea3 task \u0111\u00e3 \u5b8c\u4e86 trong k\u1ef3; tab \u30e1\u30e2 c\u00f3 n\u00fat s\u1eeda, \u00f4 so\u1ea1n r\u1ed9ng, vi\u1ec7c c\u1ea7n l\u00e0m, ghim v\u00e0 m\u00e0u",
-    "published":  "2026-12-24T01:57:56Z",
+    "version":  "3.3.199.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.199.0/KCCManagerSetup-3.3.199.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.199.0",
+    "notes":  "\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u7ba1\u7406 v\u00e0 \u8a2d\u8a08\u30b0\u30eb\u30fc\u30d7 giao di\u1ec7n m\u1edbi; \u8a2d\u8a08\u30b0\u30eb\u30fc\u30d7 th\u00eam 5 ph\u00f2ng \u88fd\u9020 / PJ\u958b\u767a, gom nh\u00f3m theo \u624b\u914d\u756a\u53f7 v\u00e0 ph\u00e2n lo\u1ea1i tin. C\u1ea7n server 3.3.199.0 \u0111\u1ec3 d\u00f9ng 5 ph\u00f2ng.",
+    "published":  "2026-12-24T02:07:33Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "483F19AD28D55D69B0FAF4F58EA17F9A6E44303BA43638BDF779CDA975D540E0",
+                     "value":  "B98209EE9053E6597EC9E43B30D3BE496A4030D1B001AF14446D144DC05EA8BA",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
