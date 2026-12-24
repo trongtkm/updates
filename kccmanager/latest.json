@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.196.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.196.0/KCCManagerSetup-3.3.196.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.196.0",
-    "notes":  "3.3.196.0: B\u1ea3ng nh\u1eadp gi\u1edd (\u9032\u6357\u8868, k\u1ebf ho\u1ea1ch tu\u1ea7n, khung s\u1eeda h\u1ea1ng m\u1ee5c, popup Gantt): h\u00e0ng \u0111\u00e3 c\u00f3 gi\u1edd th\u00ec m\u1ecdi \u00f4 tr\u1ed1ng c\u1ee7a h\u00e0ng c\u0169ng t\u00f4 xanh.",
-    "published":  "2026-12-24T01:34:04Z",
+    "version":  "3.3.198.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.198.0/KCCManagerSetup-3.3.198.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.198.0",
+    "notes":  "L\u1ecbch desktop: tab \u6b8b\u696d hi\u1ec7n \u0111\u1ee7 task \u0111\u01b0\u1ee3c giao, g\u1ed3m c\u1ea3 task \u0111\u00e3 \u5b8c\u4e86 trong k\u1ef3; tab \u30e1\u30e2 c\u00f3 n\u00fat s\u1eeda, \u00f4 so\u1ea1n r\u1ed9ng, vi\u1ec7c c\u1ea7n l\u00e0m, ghim v\u00e0 m\u00e0u",
+    "published":  "2026-12-24T01:57:56Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "16353A5D36DE8DD34C4D91E8F93CAF207A04A6921D2E803873BA4073FBDF236B",
+                     "value":  "483F19AD28D55D69B0FAF4F58EA17F9A6E44303BA43638BDF779CDA975D540E0",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
