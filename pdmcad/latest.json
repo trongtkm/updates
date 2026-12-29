@@ -1,17 +1,17 @@
 {
     "app":  "pdmcad",
-    "version":  "3.8.1",
-    "url":  "https://github.com/trongtkm/updates/releases/download/pdmcad-v3.8.1/PDMCADSetup-3.8.1.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/pdmcad-v3.8.1",
-    "notes":  "PDM CAD 3.8.1: nh\u1eadn t\u1ec7p g\u1eedi l\u00ean v\u00e0o \u1ed5 trong m\u00e1y ch\u1ee7, s\u1eeda 6 l\u1ed7i \u0111\u1ed3ng b\u1ed9 c\u00f2n l\u1ea1i.",
-    "published":  "2026-12-24T03:03:11Z",
+    "version":  "3.9.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/pdmcad-v3.9.0/PDMCADSetup-3.9.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/pdmcad-v3.9.0",
+    "notes":  "Th\u00eam c\u1ed9t Share: ng\u01b0\u1eddi \u0111\u01b0a t\u1ec7p l\u00ean ch\u1ecdn c\u00f3 cho c\u1ea3 d\u1ef1 \u00e1n th\u1ea5y t\u1ec7p hay kh\u00f4ng. T\u1ec7p ch\u01b0a Share ch\u1ec9 ng\u01b0\u1eddi \u0111\u01b0a l\u00ean v\u00e0 Admin th\u1ea5y.",
+    "published":  "2026-12-29T03:59:03Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "793A7672BEF4C45F07908B7D36D249B4A52CCC81AF7FEABC70F9FEB8C267D6B6",
+                     "value":  "B30C39A18F4BF5A87940D2EC27642CF6E2F09B4E977E63439C4DC5F8F26A2391",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
