@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.209.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.209.0/KCCManagerSetup-3.3.209.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.209.0",
-    "notes":  "Xu\u1ea5t Excel t\u0103ng ca: ch\u1ecdn c\u00f3 xu\u1ea5t \u0111\u01a1n ch\u01b0a \u0111\u01b0\u1ee3c Leader/HR x\u00e1c nh\u1eadn hay kh\u00f4ng; HR l\u01b0u gi\u1edd trong b\u1ea3ng th\u00e1ng \u0111\u01b0\u1ee3c t\u00ednh l\u00e0 x\u00e1c nh\u1eadn.",
-    "published":  "2026-12-29T10:04:22Z",
+    "version":  "3.3.210.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.210.0/KCCManagerSetup-3.3.210.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.210.0",
+    "notes":  "Nh\u1eafc Leader x\u00e1c nh\u1eadn gi\u1edd t\u0103ng ca t\u1eeb 9:00, tr\u01b0\u1edbc h\u1ea1n 10:00 m\u1ed9t gi\u1edd (popup trong app v\u00e0 Chatwork).",
+    "published":  "2026-12-29T10:15:44Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "38BB2EDF392A9A4DE6AA55B2A41F92C6A3B1BAEE57E38F74BAF221CA3C2CA83D",
+                     "value":  "DE52D96C299E71C38D910DED30FDFAAA38FF576321FF0B97334073F1625F7C72",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
