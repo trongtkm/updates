@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.207.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.207.0/KCCManagerSetup-3.3.207.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.207.0",
-    "notes":  "Popup t\u1ea3i c\u00f4ng vi\u1ec7c v\u00e0 l\u1ecbch c\u00e1 nh\u00e2n: th\u00eam h\u00e0ng gi\u1edd ngh\u1ec9 ph\u00e9p (\u0111\u00e3 duy\u1ec7t / ch\u1edd duy\u1ec7t); s\u1eeda \u0111\u01a1n ngh\u1ec9 qua cu\u1ed1i tu\u1ea7n ho\u1eb7c ng\u00e0y l\u1ec5 b\u1ecb l\u1ec7ch ng\u00e0y (c\u1ea7n server 3.3.207.0)",
-    "published":  "2026-12-29T09:27:28Z",
+    "version":  "3.3.208.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.208.0/KCCManagerSetup-3.3.208.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.208.0",
+    "notes":  "Tab \u6709\u7d66: giao di\u1ec7n m\u1edbi, l\u1ecdc v\u00e0 gom nh\u00f3m theo ph\u00f2ng ban, tab l\u1ecbch th\u00e1ng, duy\u1ec7t nhanh tr\u00ean danh s\u00e1ch",
+    "published":  "2026-12-29T09:40:24Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "8BF419F3506FC7A36074667F4F8DF1076BB3B7F16230CF82943885D6726EE9BB",
+                     "value":  "C61282B3A73B3DC00FCAAE12FA31E3F4BCD66E8C1D18A772763AAF418DF7D440",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
