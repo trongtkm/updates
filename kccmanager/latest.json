@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.205.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.205.0/KCCManagerSetup-3.3.205.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.205.0",
-    "notes":  "Tab th\u00f4ng b\u00e1o: Leader/HR/Admin nh\u1eadp l\u1ecbch v\u00e0 th\u00f4ng b\u00e1o cho ng\u01b0\u1eddi \u0111\u01b0\u1ee3c ch\u1ec9 \u0111\u1ecbnh, popup th\u00f4ng b\u00e1o m\u1edbi gi\u1eefa m\u00e0n h\u00ecnh. Ch\u1ec9 Leader/HR/Admin \u0111\u01b0\u1ee3c ch\u1ec9nh gi\u1edd v\u00e0 ng\u00e0y k\u1ebf ho\u1ea1ch, th\u00e0nh vi\u00ean ch\u1ec9 xem.",
-    "published":  "2026-12-29T03:57:05Z",
+    "version":  "3.3.206.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.206.0/KCCManagerSetup-3.3.206.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.206.0",
+    "notes":  "\u8a2d\u8a08\u30bf\u30b9\u30af: s\u1eeda tay th\u00f4ng tin task (\u4f5c\u696d\u4f9d\u983c\u65e5, \u5de5\u4e8b\u756a\u53f7, \u73fe\u5834\u540d, \u9805\u76ee, \u4f5c\u696d\u533a\u5206, \u4f5c\u696d\u5185\u5bb9\u8a73\u7d30); khi ng\u01b0\u1eddi t\u1ea1o s\u1eeda task tr\u00ean Chatwork th\u00ec h\u1ecfi c\u00f3 gi\u1eef ph\u1ea7n \u0111\u00e3 s\u1eeda tay kh\u00f4ng. C\u1ea7n server 3.3.206.0.",
+    "published":  "2026-12-29T08:36:44Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "CC7DAAB703E0D57C7ADFE3E74C968B902FC8D124D1F7CF2D8226EAADEFA3E4D0",
+                     "value":  "9C1120EE1E3D5D88E80A359FDAD375C9D3E6F62B2DE09357A9CDE313E2CFF71B",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
