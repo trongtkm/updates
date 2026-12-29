@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.211.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.211.0/KCCManagerSetup-3.3.211.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.211.0",
-    "notes":  "Gi\u1eef x\u00e1c nh\u1eadn t\u0103ng ca c\u1ee7a Leader khi nh\u00e2n vi\u00ean b\u1ea5m gi\u1edd; Excel T\u1ed5ng h\u1ee3p g\u1ed9p gi\u1edd ch\u01b0a x\u00e1c nh\u1eadn v\u00e0o c\u00e1c c\u1ed9t gi\u1edd c\u0169.",
-    "published":  "2026-12-29T18:59:58Z",
+    "version":  "3.3.214.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.214.0/KCCManagerSetup-3.3.214.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.214.0",
+    "notes":  "Tab t\u0103ng ca giao di\u1ec7n m\u1edbi cho HR, Leader, nh\u00e2n vi\u00ean: danh s\u00e1ch, l\u1ecbch, l\u1ecdc theo tr\u1ea1ng th\u00e1i. Hi\u1ec7n task / \u624b\u914d\u756a\u53f7 c\u1ee7a t\u1eebng \u0111\u01a1n, b\u00e1o \u0111\u01a1n ch\u01b0a c\u00f3 task, b\u1ea5m ch\u1ecdn nhanh vi\u1ec7c \u0111ang l\u00e0m tr\u00ean t\u1edd \u0111\u01a1n.",
+    "published":  "2026-12-29T20:16:22Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "A6F06D8B3551AC3E2CCD581B390969B664D96326FC97139CD8A5860CF17A7176",
+                     "value":  "ABCF12780DF2934F4B164C4869ABA5C8827FFC5C69F3F8936C66A8329996756F",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
