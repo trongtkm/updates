@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.5.0.9",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.9/XToolProSetup-3.5.0.9.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.9",
-    "notes":  "3.5.0.9: Pack and Go: new panel with four ways to copy (rename by several rules, several sets at once, to another folder, backup as a folder or zip); the new names are shown at once, drawings that read another model are found and left unticked, and the new set is checked after copying. Save to Next and Rename also leave out such drawings and say so in the report. Write to model: when an order number has several orders in KCCManager a window lets you choose one, the newest is on top. Templates: an update no longer overwrites the swTemplete folder; only its Draw folder is replaced by the new set, once, in this version, and the old Draw templates are first copied to the folder swTempleteBackup inside the install folder. New button in Settings to rewrite the default templates, with a backup first. Help guide: new topics for all of these in Vietnamese, Japanese and English. Known problems: SOLIDWORKS can still close by itself or stop responding during Flatten to DXF, and can close when switching configurations; save your work first. Tested on SOLIDWORKS 2026; not yet tested on SOLIDWORKS 2024.",
-    "published":  "2026-12-24T05:17:45Z",
+    "version":  "3.5.0.10",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.10/XToolProSetup-3.5.0.10.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.10",
+    "notes":  "3.5.0.10: Balloon: parts seen exactly from the edge (thin plates in a plan view) no longer lose their balloon. When balloons are added to a sheet that already has some, the new ones get the same size, stay close to their part and no longer draw a line across the whole view; balloons no longer overlap when the circle is larger than the text. AI learning (DrawLearn) now rests while the SWITool BOM Manager runs a command such as writing the assembly number, because its recorder could make SOLIDWORKS 2026 close by itself when a drawing was closed; update the SWITool modules as well.",
+    "published":  "2026-12-30T12:34:48Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "EC5B31D0AE0BB2072F3F999BEA44460EDE2C2896FE65A4DF1CE566E1E8107B4F",
+                     "value":  "FC622ABC2FD9C6A4EBA462F78476845650CA848552B382F74FF06E678DEEA32B",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
