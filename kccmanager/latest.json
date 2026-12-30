@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.220.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.220.0/KCCManagerSetup-3.3.220.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.220.0",
-    "notes":  "Leader x\u00e1c nh\u1eadn \u0111i l\u00e0m s\u1edbm theo v\u00e2n tay; kh\u00f4ng v\u1ec1 s\u1edbm th\u00ec gi\u1edd \u0111i s\u1edbm th\u00e0nh t\u0103ng ca s\u00e1ng",
-    "published":  "2026-12-30T01:53:35Z",
+    "version":  "3.3.222.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.222.0/KCCManagerSetup-3.3.222.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.222.0",
+    "notes":  "B\u1eadt/t\u1eaft b\u1ea3n tin Chatwork ri\u00eang t\u1eebng ng\u01b0\u1eddi trong \u793e\u54e1\u7ba1\u7406 (c\u1ed9t Chatwork\u307e\u3068\u3081). C\u1ea7n server 3.3.222.0.",
+    "published":  "2026-12-30T05:14:15Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "FFC64DEC420B0DBEDFEC03AC80E77BE49CCE1AB4901E260EDB2BE9D057560DF6",
+                     "value":  "F1DA36478BE15C9E77DA3FD375DCFEEC1A37B3353F6E3EB834F629F88DE65EA1",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
