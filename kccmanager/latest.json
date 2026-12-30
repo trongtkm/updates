@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.216.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.216.0/KCCManagerSetup-3.3.216.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.216.0",
-    "notes":  "Tab V\u00e2n tay c\u00f3 th\u00eam m\u1ee5c Thi\u1ebft b\u1ecb: xem pin kh\u00f3a c\u1eeda, gateway, s\u00f3ng v\u00e0 b\u1ea3n firmware. Server t\u1ef1 nh\u1eafn Chatwork khi pin kh\u00f3a y\u1ebfu ho\u1eb7c gateway m\u1ea5t k\u1ebft n\u1ed1i.",
-    "published":  "2026-12-29T23:33:28Z",
+    "version":  "3.3.217.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.217.0/KCCManagerSetup-3.3.217.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.217.0",
+    "notes":  "Trang t\u0103ng ca c\u1ee7a Leader: b\u1ecf c\u1ed9t ph\u00f2ng ban, b\u1ea3ng C\u1ea7n x\u1eed l\u00fd g\u1ecdn h\u01a1n, \u0111\u01a1n g\u1ea7n h\u1ebft h\u1ea1n l\u00ean \u0111\u1ea7u. S\u1eeda tab Theo tu\u1ea7n b\u00e1o nh\u1ea7m \u0027Ch\u01b0a c\u00f3 task\u0027.",
+    "published":  "2026-12-30T01:44:58Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "E0C547EF2994E1AF9B1DF62E57AD0ECB6FF682579F2779E6FC313038761097F9",
+                     "value":  "B7C7A027D9D833666CA34544C4C8406472739DCE1E5331E3B0CB94A80B7E26CB",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
