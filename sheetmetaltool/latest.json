@@ -1,17 +1,17 @@
 {
     "app":  "sheetmetaltool",
-    "version":  "0.13.1",
-    "url":  "https://github.com/trongtkm/updates/releases/download/sheetmetaltool-v0.13.1/SheetMetalTool_Setup_0.13.1.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/sheetmetaltool-v0.13.1",
-    "notes":  "Th\u01b0 vi\u1ec7n k\u1ebft c\u1ea5u, v\u1eadt li\u1ec7u t\u1ef1 nh\u1eadp, ki\u1ec3m o\u1eb1n (ngang, u\u1ed1n xo\u1eafn, gi\u1edbi h\u1ea1n 0,45), khe \u76ee\u5730 v\u00e0 gi\u00e3n n\u1edf nhi\u1ec7t, thi\u1ebft k\u1ebf theo TCVN 2737/5575 k\u00e8m thuy\u1ebft minh, ph\u00e2n t\u00edch v\u00f5ng l\u1edbn, giao di\u1ec7n v\u00e0 tr\u1ee3 gi\u00fap ti\u1ebfng Vi\u1ec7t, Nh\u1eadt, Anh. K\u1ebft qu\u1ea3 d\u00f9ng cho thi\u1ebft k\u1ebf s\u01a1 b\u1ed9.",
-    "published":  "2026-12-31T09:03:55Z",
+    "version":  "0.14.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/sheetmetaltool-v0.14.0/SheetMetalTool_Setup_0.14.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/sheetmetaltool-v0.14.0",
+    "notes":  "N\u00fat C\u1eadp nh\u1eadt v\u00e0 C\u00e0i \u0111\u1eb7t ngay tr\u00ean thanh tr\u00ean c\u00f9ng (ng\u00f4n ng\u1eef, t\u1ef1 ki\u1ec3m tra b\u1ea3n m\u1edbi, v\u1eadt li\u1ec7u, th\u01b0 m\u1ee5c d\u1eef li\u1ec7u), s\u1eeda c\u00e1c l\u1ed7i hi\u1ec3n th\u1ecb \u1edf giao di\u1ec7n ti\u1ebfng Nh\u1eadt v\u00e0 ti\u1ebfng Anh, b\u1ed5 sung tr\u1ee3 gi\u00fap. K\u1ebft qu\u1ea3 d\u00f9ng cho thi\u1ebft k\u1ebf s\u01a1 b\u1ed9.",
+    "published":  "2026-12-31T09:29:58Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "32EF175588D999B0CCBB2EF6B5B8390453B4ECFED7719CFCBAA9F21C9CFD8594",
+                     "value":  "ACB27C5753B31BE55F9F65829AC6BC5E06DFB5A0C84BCA713117CAB84C9CC2D3",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
