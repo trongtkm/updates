@@ -1,17 +1,17 @@
 {
     "app":  "xtoolkcc",
-    "version":  "3.5.0.11",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.5.0.11/XToolKCCSetup-3.5.0.11.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.5.0.11",
-    "notes":  "3.5.0.11: Drawing to PDF with the PDF24 printer: the save window now suggests the file name from the order number (tehai bango): the number alone for part drawings, for example 8374.pdf, and the number followed by the shipping-state drawing suffix for unit drawings; the PDF unit button of the BOM tab uses the same name and no longer adds the date and time. The name can still be changed before saving; without an order number the name of the open file is suggested.",
-    "published":  "2026-12-31T03:59:17Z",
+    "version":  "3.5.0.12",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolkcc-v3.5.0.12/XToolKCCSetup-3.5.0.12.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolkcc-v3.5.0.12",
+    "notes":  "3.5.0.12: Dup Parts: parts are compared by their exact 3D shape; mirrored parts, parts whose holes are shifted and parts with a different thread are reported separately, with a new column for shifted holes and a button that shows the two shapes on top of each other. Materials, Bend Table and K-Factor: XToolPro and the SWITool modules now write them with the same code; the bend table follows the new material, tables with a date in their name are found, an empty material is never written, parts that are already right are not saved again, the ura colour of faces is kept when the bend table or K-Factor changes, and the Finished list of the user is kept. Flatten + 2D: holes on the flat blank keep their sharp corners; please flatten and export again blanks with holes made by older versions before cutting.",
+    "published":  "2026-12-31T11:24:38Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "381F1A6CA3F1D36A68971D03D8639CCA10291F64174851C4985E92B6B8357645",
+                     "value":  "6EF9A730D9C2B61DA6F51FD37EBEE4CB0EE36BDBCCB5AB86292C8A133CF123F0",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
