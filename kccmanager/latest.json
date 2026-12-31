@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.235.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.235.0/KCCManagerSetup-3.3.235.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.235.0",
-    "notes":  "Tab \u6709\u7d66: th\u00eam c\u1ed9t ph\u00e9p c\u00f2n l\u1ea1i (\u6b8b\u65e5\u6570) sau c\u1ed9t s\u1ed1 ng\u00e0y ngh\u1ec9, \u1edf danh s\u00e1ch \u0111\u01a1n v\u00e0 danh s\u00e1ch ch\u01b0a duy\u1ec7t.",
-    "published":  "2026-12-31T04:36:22Z",
+    "version":  "3.3.236.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.236.0/KCCManagerSetup-3.3.236.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.236.0",
+    "notes":  "\u0110\u01a1n ngh\u1ec9 k\u00e9o qua n\u0103m m\u1edbi t\u1ef1 chia ph\u00e9p theo t\u1eebng n\u0103m, v\u1eabn l\u00e0 m\u1ed9t \u0111\u01a1n v\u00e0 duy\u1ec7t m\u1ed9t l\u1ea7n. C\u1ea7n server 3.3.236.0 \u0111\u1ec3 s\u1ed1 ph\u00e9p kh\u1edbp.",
+    "published":  "2026-12-31T05:43:33Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "C666C56D6ED2A6BC5AD5D63E39B48B07CE80A92C489DA3DC04BD932323E691C9",
+                     "value":  "E6F7A48AB937D455D9143524ECAFA5C7D729035279098151071D4A1A5DD1C60F",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
