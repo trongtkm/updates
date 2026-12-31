@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.236.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.236.0/KCCManagerSetup-3.3.236.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.236.0",
-    "notes":  "\u0110\u01a1n ngh\u1ec9 k\u00e9o qua n\u0103m m\u1edbi t\u1ef1 chia ph\u00e9p theo t\u1eebng n\u0103m, v\u1eabn l\u00e0 m\u1ed9t \u0111\u01a1n v\u00e0 duy\u1ec7t m\u1ed9t l\u1ea7n. C\u1ea7n server 3.3.236.0 \u0111\u1ec3 s\u1ed1 ph\u00e9p kh\u1edbp.",
-    "published":  "2026-12-31T05:43:33Z",
+    "version":  "3.3.237.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.237.0/KCCManagerSetup-3.3.237.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.237.0",
+    "notes":  "\u8a2d\u8a08\u30bf\u30b9\u30af: n\u00fat g\u1eedi ZIP m\u1edf \u0111\u01b0\u1ee3c th\u01b0 m\u1ee5c Release c\u1ee7a PDM (d\u1ef1 \u00e1n c\u0169 v\u1eabn d\u00f9ng \u0111\u01b0\u1ee3c), l\u1ea5y file ZIP m\u1edbi nh\u1ea5t. Server kh\u00f4ng \u0111\u1ed5i.",
+    "published":  "2026-12-31T08:43:44Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "E6F7A48AB937D455D9143524ECAFA5C7D729035279098151071D4A1A5DD1C60F",
+                     "value":  "7F1E7BAB7F11BBEAC64A6BFC3608275ADE865563BAC8B1B57DF5A43C3B9267E4",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
