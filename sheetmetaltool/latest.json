@@ -1,17 +1,17 @@
 {
     "app":  "sheetmetaltool",
-    "version":  "0.15.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/sheetmetaltool-v0.15.0/SheetMetalTool_Setup_0.15.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/sheetmetaltool-v0.15.0",
-    "notes":  "Giao di\u1ec7n m\u1edbi ki\u1ec3u Windows 11: n\u1ec1n trong su\u1ed1t (tr\u00ean Windows 11), n\u1ec1n s\u00e1ng v\u00e0 n\u1ec1n t\u1ed1i, trang T\u1ed5ng quan, t\u00ecm ki\u1ebfm Ctrl+F, d\u00f2ng t\u1ed5ng k\u1ebft k\u1ebft qu\u1ea3. Ph\u1ea7n t\u00ednh to\u00e1n gi\u1eef nguy\u00ean. K\u1ebft qu\u1ea3 d\u00f9ng cho thi\u1ebft k\u1ebf s\u01a1 b\u1ed9.",
-    "published":  "2026-12-31T14:29:39Z",
+    "version":  "0.16.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/sheetmetaltool-v0.16.0/SheetMetalTool_Setup_0.16.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/sheetmetaltool-v0.16.0",
+    "notes":  "K\u1ebft qu\u1ea3 thay \u0111\u1ed5i ch\u00fat \u00edt so v\u1edbi 0.15.0: m\u1eb7t c\u1eaft u\u1ed1n nay \u0111\u01b0\u1ee3c t\u00ednh v\u1edbi g\u00f3c l\u01b0\u1ee3n theo b\u00e1n k\u00ednh u\u1ed1n R, n\u00ean I v\u00e0 W nh\u1ecf h\u01a1n (th\u01b0\u1eddng 3 \u0111\u1ebfn 11 %) v\u00e0 s\u00e1t catalog JIS h\u01a1n. H\u00e3y t\u00ednh l\u1ea1i c\u00e1c ph\u01b0\u01a1ng \u00e1n \u0111ang s\u00e1t gi\u1edbi h\u1ea1n. Th\u00eam ph\u00e9p ki\u1ec3m o\u1eb1n m\u00e9o cho m\u1eb7t c\u1eaft c\u00f3 m\u00e9p (C, Z c\u00f3 m\u00e9p, omega). M\u1ee5c m\u1edbi Kho d\u1eef li\u1ec7u thi\u1ebft k\u1ebf: 184 m\u1eb7t c\u1eaft ti\u00eau chu\u1ea9n v\u00e0 9 b\u1ea3ng s\u1ed1 li\u1ec7u c\u00f3 ghi ngu\u1ed3n. Th\u01b0 vi\u1ec7n k\u1ebft c\u1ea5u t\u0103ng t\u1eeb 26 l\u00ean 58 k\u1ebft c\u1ea5u. M\u1ee5c m\u1edbi H\u1ed3 s\u01a1 t\u00ednh to\u00e1n: \u5f37\u5ea6\u8a08\u7b97\u66f8 theo ti\u00eau chu\u1ea9n Nh\u1eadt v\u00e0 thuy\u1ebft minh theo TCVN, l\u01b0u th\u00e0nh PDF. B\u1ea3ng k\u1ebft qu\u1ea3 lu\u00f4n n\u1eb1m g\u1ecdn trong c\u1eeda s\u1ed5. K\u1ebft qu\u1ea3 d\u00f9ng cho thi\u1ebft k\u1ebf s\u01a1 b\u1ed9.",
+    "published":  "2026-12-31T18:11:18Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "CAED3A36FE79E2C06BA78E84459912C60A0FBBAD0613E439F08C2D506278A6E2",
+                     "value":  "F80D4E421FF02C47F65B0BFC12A584DFB61E92861148A328FF272DC5EBD6B5D9",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
