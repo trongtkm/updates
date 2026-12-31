@@ -1,17 +1,17 @@
 {
     "app":  "sheetmetaltool",
-    "version":  "0.14.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/sheetmetaltool-v0.14.0/SheetMetalTool_Setup_0.14.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/sheetmetaltool-v0.14.0",
-    "notes":  "N\u00fat C\u1eadp nh\u1eadt v\u00e0 C\u00e0i \u0111\u1eb7t ngay tr\u00ean thanh tr\u00ean c\u00f9ng (ng\u00f4n ng\u1eef, t\u1ef1 ki\u1ec3m tra b\u1ea3n m\u1edbi, v\u1eadt li\u1ec7u, th\u01b0 m\u1ee5c d\u1eef li\u1ec7u), s\u1eeda c\u00e1c l\u1ed7i hi\u1ec3n th\u1ecb \u1edf giao di\u1ec7n ti\u1ebfng Nh\u1eadt v\u00e0 ti\u1ebfng Anh, b\u1ed5 sung tr\u1ee3 gi\u00fap. K\u1ebft qu\u1ea3 d\u00f9ng cho thi\u1ebft k\u1ebf s\u01a1 b\u1ed9.",
-    "published":  "2026-12-31T09:29:58Z",
+    "version":  "0.15.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/sheetmetaltool-v0.15.0/SheetMetalTool_Setup_0.15.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/sheetmetaltool-v0.15.0",
+    "notes":  "Giao di\u1ec7n m\u1edbi ki\u1ec3u Windows 11: n\u1ec1n trong su\u1ed1t (tr\u00ean Windows 11), n\u1ec1n s\u00e1ng v\u00e0 n\u1ec1n t\u1ed1i, trang T\u1ed5ng quan, t\u00ecm ki\u1ebfm Ctrl+F, d\u00f2ng t\u1ed5ng k\u1ebft k\u1ebft qu\u1ea3. Ph\u1ea7n t\u00ednh to\u00e1n gi\u1eef nguy\u00ean. K\u1ebft qu\u1ea3 d\u00f9ng cho thi\u1ebft k\u1ebf s\u01a1 b\u1ed9.",
+    "published":  "2026-12-31T14:29:39Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "ACB27C5753B31BE55F9F65829AC6BC5E06DFB5A0C84BCA713117CAB84C9CC2D3",
+                     "value":  "CAED3A36FE79E2C06BA78E84459912C60A0FBBAD0613E439F08C2D506278A6E2",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
