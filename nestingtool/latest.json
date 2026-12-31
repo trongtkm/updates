@@ -1,17 +1,17 @@
 {
     "app":  "nestingtool",
-    "version":  "0.1.99",
-    "url":  "https://github.com/trongtkm/updates/releases/download/nestingtool-v0.1.99/NestingTool_Setup_0.1.99.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/nestingtool-v0.1.99",
-    "notes":  "L\u00f5i x\u1ebfp m\u1edbi: ch\u1ebf \u0111\u1ed9 Chu\u1ea9n nhanh h\u01a1n kho\u1ea3ng 26 %, C\u00e2n b\u1eb1ng nhanh h\u01a1n kho\u1ea3ng 38 % (\u0111o tr\u00ean 32 v\u00e0 12 \u0111\u01a1n x\u01b0\u1edfng). T\u1ed1n \u00edt ph\u00f4i h\u01a1n kho\u1ea3ng 1 % tr\u00ean c\u00e1c \u0111\u01a1n \u0111\u00e3 \u0111o. Hai \u0111\u01a1n l\u1edbn 590 v\u00e0 745 gi\u1eef nguy\u00ean s\u1ed1 t\u1ea5m.",
-    "published":  "2026-12-23T10:15:53Z",
+    "version":  "0.2.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/nestingtool-v0.2.0/NestingTool_Setup_0.2.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/nestingtool-v0.2.0",
+    "notes":  "S\u1eeda l\u1ed7i m\u1ed9t s\u1ed1 \u0111\u01a1n kh\u00f4ng ra k\u1ebft qu\u1ea3 x\u1ebfp. Giao di\u1ec7n m\u1edbi: xem b\u1ed1 c\u1ee5c trong l\u00fac x\u1ebfp, b\u1ea5m D\u1eebng v\u1eabn gi\u1eef b\u1ed1 c\u1ee5c t\u1ed1t nh\u1ea5t, ki\u1ec3m tra b\u1ed1 c\u1ee5c. Ch\u1ebf \u0111\u1ed9 Chu\u1ea9n ch\u1ea1y l\u00e2u h\u01a1n kho\u1ea3ng 7 %.",
+    "published":  "2026-12-31T14:30:49Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "BC3FB57981C115C3C44BD4B9ECB168A471251FF7F39278A658974E1AC04566CF",
+                     "value":  "0554F09E7204ECB1CABD73FFEF28475242363BE3B6E2FAE456C64F9C4ADFE19E",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
