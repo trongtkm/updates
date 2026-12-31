@@ -1,17 +1,17 @@
 {
     "app":  "sheetmetaltool",
-    "version":  "0.7.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/sheetmetaltool-v0.7.0/SheetMetalTool_Setup_0.7.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/sheetmetaltool-v0.7.0",
-    "notes":  "B\u1ea3n \u0111\u1ea7u ti\u00ean: c\u1eeda s\u1ed5 v\u1ebd m\u1eb7t c\u1eaft ki\u1ec3u PressTool, t\u1ea3i gi\u00f3 theo Th\u00f4ng c\u00e1o 1454/1458, v\u1eadt li\u1ec7u JIS, 16 lo\u1ea1i k\u1ebft c\u1ea5u, ki\u1ec3m b\u1ec1n d\u1ea7m, t\u1ea5m, thanh n\u00e9n v\u00e0 m\u1ed1i gh\u00e9p, ph\u00e2n t\u00edch t\u1ea5m c\u00f3 g\u00e2n v\u00e0 khung, Help c\u00f3 h\u00ecnh \u0111\u1ed9ng, t\u1ef1 c\u1eadp nh\u1eadt. K\u1ebft qu\u1ea3 d\u00f9ng cho thi\u1ebft k\u1ebf s\u01a1 b\u1ed9.",
-    "published":  "2026-12-31T05:12:32Z",
+    "version":  "0.13.1",
+    "url":  "https://github.com/trongtkm/updates/releases/download/sheetmetaltool-v0.13.1/SheetMetalTool_Setup_0.13.1.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/sheetmetaltool-v0.13.1",
+    "notes":  "Th\u01b0 vi\u1ec7n k\u1ebft c\u1ea5u, v\u1eadt li\u1ec7u t\u1ef1 nh\u1eadp, ki\u1ec3m o\u1eb1n (ngang, u\u1ed1n xo\u1eafn, gi\u1edbi h\u1ea1n 0,45), khe \u76ee\u5730 v\u00e0 gi\u00e3n n\u1edf nhi\u1ec7t, thi\u1ebft k\u1ebf theo TCVN 2737/5575 k\u00e8m thuy\u1ebft minh, ph\u00e2n t\u00edch v\u00f5ng l\u1edbn, giao di\u1ec7n v\u00e0 tr\u1ee3 gi\u00fap ti\u1ebfng Vi\u1ec7t, Nh\u1eadt, Anh. K\u1ebft qu\u1ea3 d\u00f9ng cho thi\u1ebft k\u1ebf s\u01a1 b\u1ed9.",
+    "published":  "2026-12-31T09:03:55Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "E5DFBEE8687FF22F072FA5BB4207136EEA3785C459A1A69C98FA89293CB80709",
+                     "value":  "32EF175588D999B0CCBB2EF6B5B8390453B4ECFED7719CFCBAA9F21C9CFD8594",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
