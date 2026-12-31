@@ -1,17 +1,17 @@
 {
     "app":  "kccmanager",
-    "version":  "3.3.231.0",
-    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.231.0/KCCManagerSetup-3.3.231.0.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.231.0",
-    "notes":  "Form ngh\u1ec9 ph\u00e9p v\u00e0 danh s\u00e1ch nh\u00e2n vi\u00ean ch\u1ec9 c\u00f2n hi\u1ec7n m\u1ed9t s\u1ed1 ph\u00e9p c\u00f2n l\u1ea1i. B\u1ecf c\u1ed9t Ph\u00e9p n\u0103m c\u0169 v\u00e0 d\u00f2ng \u0111\u00e3 d\u00f9ng / t\u1ed5ng.",
-    "published":  "2026-12-30T22:27:07Z",
+    "version":  "3.3.234.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/kccmanager-v3.3.234.0/KCCManagerSetup-3.3.234.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/kccmanager-v3.3.234.0",
+    "notes":  "Leader duy\u1ec7t v\u00e0 x\u00e1c nh\u1eadn t\u0103ng ca xong th\u00ec n\u00fat chuy\u1ec3n th\u00e0nh \u0110\u00e3 duy\u1ec7t. Qu\u00e1 h\u1ea1n x\u00e1c nh\u1eadn th\u00ec hi\u1ec7n th\u00f4ng b\u00e1o r\u00f5 r\u00e0ng, nh\u1eafc li\u00ean h\u1ec7 HR.",
+    "published":  "2026-12-31T03:46:54Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "3A553C67D82A95EDECCC9D902F125864900FA21162B6B0CD122839CAFFA3F960",
+                     "value":  "13A2BAB6ECDB69012E4132D49E182BE7138151EC14B80A22D9CA62A75A9EE8A1",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
