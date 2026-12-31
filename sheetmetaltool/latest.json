@@ -1,0 +1,17 @@
+{
+    "app":  "sheetmetaltool",
+    "version":  "0.7.0",
+    "url":  "https://github.com/trongtkm/updates/releases/download/sheetmetaltool-v0.7.0/SheetMetalTool_Setup_0.7.0.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/sheetmetaltool-v0.7.0",
+    "notes":  "B\u1ea3n \u0111\u1ea7u ti\u00ean: c\u1eeda s\u1ed5 v\u1ebd m\u1eb7t c\u1eaft ki\u1ec3u PressTool, t\u1ea3i gi\u00f3 theo Th\u00f4ng c\u00e1o 1454/1458, v\u1eadt li\u1ec7u JIS, 16 lo\u1ea1i k\u1ebft c\u1ea5u, ki\u1ec3m b\u1ec1n d\u1ea7m, t\u1ea5m, thanh n\u00e9n v\u00e0 m\u1ed1i gh\u00e9p, ph\u00e2n t\u00edch t\u1ea5m c\u00f3 g\u00e2n v\u00e0 khung, Help c\u00f3 h\u00ecnh \u0111\u1ed9ng, t\u1ef1 c\u1eadp nh\u1eadt. K\u1ebft qu\u1ea3 d\u00f9ng cho thi\u1ebft k\u1ebf s\u01a1 b\u1ed9.",
+    "published":  "2026-12-31T05:12:32Z",
+    "mandatory":  {
+                      "value":  false,
+                      "minVersion":  null,
+                      "mode":  0
+                  },
+    "checksum":  {
+                     "value":  "E5DFBEE8687FF22F072FA5BB4207136EEA3785C459A1A69C98FA89293CB80709",
+                     "hashingAlgorithm":  "SHA256"
+                 }
+}
