@@ -1,17 +1,17 @@
 {
     "app":  "xtoolpro",
-    "version":  "3.5.0.12",
-    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.12/XToolProSetup-3.5.0.12.exe",
-    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.12",
-    "notes":  "3.5.0.12: Dup Parts: parts are compared by their exact 3D shape; mirrored parts, parts whose holes are shifted and parts with a different thread are reported separately, with a new column for shifted holes and a button that shows the two shapes on top of each other. Materials, Bend Table and K-Factor: XToolPro and the SWITool modules now write them with the same code; the bend table follows the new material, tables with a date in their name are found, an empty material is never written, parts that are already right are not saved again, the ura colour of faces is kept when the bend table or K-Factor changes, and the Finished list of the user is kept. Flatten + 2D: holes on the flat blank keep their sharp corners; please flatten and export again blanks with holes made by older versions before cutting.",
-    "published":  "2026-12-31T11:21:58Z",
+    "version":  "3.5.0.13",
+    "url":  "https://github.com/trongtkm/updates/releases/download/xtoolpro-v3.5.0.13/XToolProSetup-3.5.0.13.exe",
+    "changelog":  "https://github.com/trongtkm/updates/releases/tag/xtoolpro-v3.5.0.13",
+    "notes":  "3.5.0.13: AI learning (DrawLearn) now uses the same code as SWITool and reads documents only while SOLIDWORKS is idle and no file is being opened; before, it could read a file that had just been closed while the next one was opening. Saved lessons and the connection to the learning server are kept; an assembly that is saved and closed at once is not recorded that time. 2D drawing suggestions use the newer selection method of SWITool and can differ from before. Flatten + 2D: when the Flatten Surface command of SOLIDWORKS unfolds a hole more than 0.15 mm off its 3D shape, the hole is repaired, cut again and measured again; a hole that cannot be rebuilt gets warning H2.",
+    "published":  "2027-01-02T00:31:12Z",
     "mandatory":  {
                       "value":  false,
                       "minVersion":  null,
                       "mode":  0
                   },
     "checksum":  {
-                     "value":  "9B0A0914C5FCA510B4B7C280E6604974B0D89E3C9D562BB72E868BB3335CC058",
+                     "value":  "7ACA982631E02869ADBF18BC0706BF7696429E1D30C2D9CABF1B0812E9A87F10",
                      "hashingAlgorithm":  "SHA256"
                  }
 }
